@@ -4,7 +4,7 @@ Competitive Intelligence：Daily Intelligence → Weekly Maintenance → Event T
 
 V2：Tracker 是证据 / 长期记忆层；[月报](monthly/README.md)是阶段性判断层。Tracker 只保留当前判断、观察重点和事件证据，不追加日报全文或周维护日志。已有首轮扫描记录作为初始化证据保留。
 
-- 创建：2026-09-07；最近维护：2026-11-06（补充维护截至 2026-11-03 的可访问日报：新增 RD-006、IND-041 至 IND-045；更新 KA-001、IND-023；复核既有 Active Signals）。
+- 创建：2026-09-07；最近维护：2026-11-09（补充维护截至 2026-11-09 的可访问日报，事件窗口至 2026-11-08：新增 RD-007、KA-004、IND-046；更新 IND-019、IND-044；复核既有 Active Signals）。
 - 时间口径：Asia/Shanghai；日期 YYYY-MM-DD，来源时间保留原时区。
 - 节奏：每日发现与去重，每周五沉淀过去 7 天日报及全部 Active Signals。
 - 入库：P0 和值得持续跟踪的 P1；P2 默认过滤。
@@ -876,6 +876,36 @@ RedotPay 10 月 30 日在安全说明中称，过去三年用户累计向账户�
 #### Sources
 - S1｜[Security at RedotPay: How We Protect You](https://www.redotpay.com/news/security-at-redotpay-how-we-protect-you)｜RedotPay 官方｜发布日期：2026-10-30｜查阅日期：2026-11-06｜支持：过去三年累计充值超过 80 亿美元、900 万用户及安全控制说明｜限制：公司自报；未披露充值统计方法、净入金、余额、卡消费或收入拆分。
 
+### RD-007｜RedotPay 披露交易金额中位数低于 10 美元
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-05
+- Last Updated: 2026-11-05
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+RedotPay 11 月 5 日在官方文章中称，其全部人口群体的交易金额中位数低于 10 美元，并以此说明产品被用于日常小额消费。文章同时重申超过 900 万用户和覆盖 100 多个国家或地区；这些规模数字不是本次新增证据。[S1]
+
+#### Timeline
+- 2026-11-05｜RedotPay 首次披露跨全部人口群体的交易金额中位数低于 10 美元。[S1]
+
+#### Current Assessment
+- 事实：公司公开披露上述中位数；Confirmed 仅适用于该公司声明存在及其明确口径。
+- 推测：至少一半被纳入统计的交易金额低于 10 美元，支持其产品包含大量小额使用场景；但“交易”范围未披露，不能直接认定全部为卡消费。
+- 待验证假设：统计期间、样本量、交易类型、平均金额、频次、地区和会员层级分布，以及小额交易的单位经济性。
+
+#### Why It Matters to Sykka
+该指标为核心竞品的真实使用场景提供新的量化参照。Sykka 比较时应同时观察笔均处理成本、交易频次、成功率和贡献毛利，不能由中位数直接推算卡消费 GMV、ARPU 或用户活跃。
+
+#### Open Questions
+- [ ] “交易”是否仅指卡消费，统计期、样本量和排除规则是什么？｜验证方式：官方方法说明或经营披露｜下次量化披露时复查。
+- [ ] 小额交易在地区、用户层级、频次和单位经济上的分布如何？｜验证方式：拆分经营数据｜月结持续观察。
+
+#### Sources
+- S1｜[Trust is Earned, Not Given](https://www.redotpay.com/news/trust-is-earned-not-given)｜RedotPay 官方｜发布日期：2026-11-05｜查阅日期：2026-11-09｜支持：跨全部人口群体的交易金额中位数低于 10 美元，以及 900 万用户、100 多个国家或地区的重申｜限制：公司自报；未披露统计期、交易范围、样本量、平均金额、频次或地区分布。
+
 ### KA-003｜KAST 披露约 140 万用户及最新经营规模
 
 - Priority: P1
@@ -908,34 +938,72 @@ KAST 10 月 13 日在任命 Claire Wells 为首席法务官的公告中称，公
 - S1｜[KAST Selects Kiln's Claire Wells as Chief Legal Officer](https://www.kast.xyz/en/blog/people/kast-appoints-claire-wells-as-chief-legal-officer)｜KAST 官方｜发布日期：2026-10-13｜查阅日期：2026-10-19｜支持：任命、约 140 万用户、约 50 亿美元年化交易规模、约 250 名员工｜限制：公司自报，未给出用户活跃度或交易口径。
 - S2｜[KAST Raises $80 Million as Stablecoins Move From Infrastructure Into Mainstream Financial Services](https://www.prnewswire.com/news-releases/kast-raises-80-million-as-stablecoins-move-from-infrastructure-into-mainstream-financial-services-302708234.html)｜KAST 公司新闻稿｜发布日期：2026-03-09｜查阅日期：2026-10-19｜支持：此前已披露超过 100 万用户及接近 50 亿美元年化交易规模｜限制：同为公司自报。
 
-### IND-019｜Samsung Wallet 计划在美国原生接入 USDC 跨境转账
+### KA-004｜KAST Asset Account Convert 连接消费余额与链上资产转换
 
 - Priority: P1
-- Status: Developing
-- First Seen: 2026-10-07
-- Last Updated: 2026-10-07
+- Status: Confirmed
+- First Seen: 2026-11-05
+- Last Updated: 2026-11-05
 - Monthly Review: 无（尚无已核验的月报引用）
-- 本轮判定：NEW（2026-10-16 写入失败后的重新核验补录）
+- 本轮判定：NEW（11 月 7 日日报仅取得列表页，本轮补充核验官方详情页）
+
+#### What Happened
+KAST 11 月 5 日宣布向符合资格的用户开放 Asset Account Convert。用户可在 App 内用 Spend Account 余额购买 Solana 上的受支持资产，将资产卖回并在结算后计入 Spend Account，或在自托管 Asset Account 内进行资产间转换。支持范围包括 SOL、部分 Solana 代币及在符合条件地区开放的 xStocks；跨链转换、限价单、定投、计划转换和自定义滑点暂不支持，也不面向 KAST Business。[S1]
+
+链上资产间转换通过 LI.FI 连接独立第三方流动性来源；KAST 收取转换费，实际净报价还包含提供方费用、路由价差和滑点。xStocks 不是股票，不提供股东权利，亦不保证对底层证券的赎回权。[S1]
+
+#### Timeline
+- 2026-11-05｜KAST 发布 Asset Account Convert，并披露支持路径、地区与账户资格限制、费用和第三方路由安排。[S1]
+- 2026-11-09｜本轮成功读取官方详情页，确认该功能不同于主 App 中用于向 USD Spend Account 入金的既有 Convert。[S1]
+
+#### Current Assessment
+- 事实：官方详情页确认功能、三类转换路径、Solana 范围、LI.FI 路由、费用及风险边界；Status 为 Confirmed 仅表示对符合地区和账户资格的用户已开放，不代表全球可用。
+- 推测：KAST 正把自托管资产、代币化证券敞口与日常消费余额连接，扩大从“持有资产”到“变现后消费”的闭环，同时增加转换费收入入口。
+- 待验证假设：真实开放国家、资产清单、交易量、费率、成交成功率、滑点，以及资产卖回后转化为卡消费的增量。
+
+#### Why It Matters to Sykka
+该功能直接连接投资资产与可消费余额，扩展了 KAST 对用户资金留存和消费转化的控制点。Sykka 评估时应区分自托管界面、第三方流动性和最终 Spend Account 结算，并关注费用、风险披露与真实消费转化。
+
+#### Open Questions
+- [ ] 哪些国家、账户层级和资产实际可用，xStocks 的发行方与权利条款是什么？｜验证方式：App、Asset Account Terms 与发行方条款｜地区或资产清单更新时复查。
+- [ ] KAST 分档费率、第三方费用、成交成功率、滑点及卖回后消费转化如何？｜验证方式：费率表、实测与经营披露｜出现量化数据时复查。
+
+#### Sources
+- S1｜[Introducing Convert in Your KAST Asset Account](https://www.kast.xyz/en/blog/product/introducing-convert-in-your-kast-asset-account)｜KAST 官方｜发布日期：2026-11-05｜查阅日期：2026-11-09｜支持：功能上线、三类转换、Solana 与 xStocks 范围、自托管、LI.FI 路由、费用、资格和风险限制｜限制：未披露完整国家和资产清单、具体分档费率、交易量、成功率或消费转化。
+
+### IND-019｜Samsung Wallet 在美国上线 USDC 购买与跨境转账
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-10-07
+- Last Updated: 2026-11-05
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：UPDATE（Stripe 确认稳定币账户已开放并披露入金实现）
 
 #### What Happened
 Samsung Electronics America 10 月 7 日宣布，计划在 10 月最后一周向符合条件的美国 Galaxy 用户开放 Samsung Wallet 稳定币功能，首期支持 USDC，可向兼容钱包转账，并可向 60 多个国家的合格银行账户汇款、由收款人接收当地货币。Bastion 提供受监管的钱包与资金移动服务，Coinbase Prime 提供子托管；Samsung 自身不是银行、汇款机构或数字资产托管人。[S1]
 
+Stripe 11 月 5 日确认该 Stablecoin Account 已向符合条件的美国用户开放，覆盖 8,200 万台兼容 Galaxy 设备。用户可通过 Samsung Pay、信用卡、借记卡或 ACH 购买 USDC；Stripe Crypto Onramp 负责身份验证、合规与欺诈防控。Samsung Pay 同时已成为 Stripe Crypto Onramp 商户可用的支付方式。[S2]
+
 #### Timeline
 - 2026-10-07｜Samsung 公布功能、美国首发资格、合作方分工及计划上线窗口。[S1]
+- 2026-11-05｜Stripe 确认 Stablecoin Account 已向符合条件的美国用户开放，并披露 USDC 购买方式及 Crypto Onramp 分工。[S2]
 
 #### Current Assessment
-- 事实：产品计划、首发地区、USDC 及合作方分工已由 Samsung 官方确认。
-- 推测：手机系统钱包正在成为稳定币跨境分发入口，可能降低用户安装独立加密应用的门槛。
-- 待验证假设：功能是否按期上线、真实可用设备和走廊、费用、网络支持、激活和留存；8200 万兼容设备不等于用户采用规模。
+- 事实：Samsung 已披露产品范围，Stripe 已确认账户开放及稳定币入金实现；Confirmed 仅适用于符合条件的美国用户，不表示 8,200 万台兼容设备均已激活或使用。
+- 推测：手机系统钱包正在成为稳定币购买与跨境分发入口，可能降低用户安装独立加密应用和完成入金的门槛。
+- 待验证假设：真实可用设备和走廊、费用、网络支持、激活、转账成功率和留存；兼容设备数不等于用户采用规模。
 
 #### Why It Matters to Sykka
 系统级钱包可能直接占据跨境转账入口。Sykka 需要比较自身在地区、走廊、费率和使用体验上的差异，而不是只比较理论触达设备数。
 
 #### Open Questions
-- [ ] 10 月最后一周是否按期上线，首批网络、费用和国家清单是什么？｜验证方式：Samsung Wallet 产品页与 App 实测｜上线后复查。
+- [ ] 首批网络、费用、60 多个国家的具体清单及银行账户资格是什么？｜验证方式：Samsung Wallet 产品页与 App 实测｜产品清单更新时复查。
+- [ ] 8,200 万台兼容设备中实际激活、购买、转账和留存规模如何？｜验证方式：Samsung、Stripe 或合作方经营披露｜出现量化数据时复查。
 
 #### Sources
-- S1｜[Samsung Wallet to Bring Stablecoin Access to Eligible Galaxy Users in the US](https://news.samsung.com/us/samsung-wallet-bring-stablecoin-access-eligible-galaxy-users-us/)｜Samsung Electronics America 官方｜发布日期：2026-10-07｜查阅日期：2026-10-19｜支持：计划上线时间、美国资格、USDC、钱包与银行转账范围及合作方｜限制：尚未正式上线，覆盖与费用受资格和地区限制。
+- S1｜[Samsung Wallet to Bring Stablecoin Access to Eligible Galaxy Users in the US](https://news.samsung.com/us/samsung-wallet-bring-stablecoin-access-eligible-galaxy-users-us/)｜Samsung Electronics America 官方｜发布日期：2026-10-07｜查阅日期：2026-10-19｜支持：计划上线时间、美国资格、USDC、钱包与银行转账范围及合作方｜限制：该来源发布时尚未正式上线，覆盖与费用受资格和地区限制。
+- S2｜[Stripe powers stablecoin purchases in Samsung Wallet](https://stripe.com/newsroom/news/stripe-powers-stablecoin-purchases-in-samsung-wallet)｜Stripe 官方｜发布日期：2026-11-05｜查阅日期：2026-11-09｜支持：账户已向符合条件的美国用户开放、8,200 万台兼容设备、USDC 购买方式及 Stripe Crypto Onramp 分工｜限制：未披露激活数、购买或转账规模、费用、网络和完整走廊清单。
 
 ### IND-026｜Rain 上线嵌入式稳定币钱包并连接卡、账户与出金
 
@@ -1655,10 +1723,12 @@ SBI Holdings 与 SMBC Group 10 月 30 日签署资本业务合作协议，将围
 - First Seen: 2026-10-30
 - Last Updated: 2026-11-02
 - Monthly Review: 无（尚无已核验的月报引用）
-- 本轮判定：NEW（合并 2026-10-31 至 2026-11-03 日报中的同一安全事故进展）
+- 本轮判定：UPDATE（新增 Tether 对 USDT 冻结规模和响应时间的官方披露）
 
 #### What Happened
 Binance 10 月 30 日确认，其热钱包于 10 月 29 日 20:05 UTC 左右遭入侵，约 63 亿美元代币资产被盗，平台暂停提现并称将由 SAFU 与公司资金承担损失。公司当时称约 30 亿美元已在链上冻结、已准备超过 63.4 亿美元资金并覆盖约 80% 受影响金额；10 月 31 日称覆盖比例升至 90%，11 月 1 日开始分阶段恢复提现并称覆盖约 95%。11 月 2 日发布的储备证明零知识证明支持用户核验十种主要资产至少 1:1 支持，但剩余约 5% 低流动性代币仍待补足。[S1][S2][S3][S4]
+
+Tether 11 月 2 日另行披露，其在攻击发生后 30 分钟内冻结超过 15 亿美元相关 USDT，并称 FBI 已将攻击归因于朝鲜。该披露确认的是发行方冻结规模和响应时间，不等于资金已经追回、返还用户或完成独立归因核验。[S5]
 
 #### Timeline
 - 2026-10-29｜热钱包遭入侵；平台随后暂停提现。[S1]
@@ -1666,11 +1736,12 @@ Binance 10 月 30 日确认，其热钱包于 10 月 29 日 20:05 UTC 左右遭�
 - 2026-10-31｜公司称覆盖比例升至 90%，十种主要资产已 100% 支持，并完成新的储备快照。[S2]
 - 2026-11-01｜首批网络和资产分阶段恢复提现；公司称覆盖比例升至约 95%。[S3]
 - 2026-11-02｜10 月 31 日储备快照的完整零知识证明生成；其余低流动性资产和更多提现网络仍在恢复。[S4]
+- 2026-11-02｜Tether 披露在事故后 30 分钟内冻结超过 15 亿美元相关 USDT，并转述 FBI 的归因结论。[S5]
 
 #### Current Assessment
-- 事实：事故规模、恢复步骤和覆盖比例来自 Binance 官方连续公告；零知识证明支持指定资产在该快照时点的 1:1 覆盖，不等于事故原因、损失追回或全部资产恢复已独立验证。
+- 事实：事故规模、恢复步骤和覆盖比例来自 Binance 官方连续公告；Tether 官方确认超过 15 亿美元 USDT 的冻结规模和响应时间。零知识证明与冻结分别只支持快照覆盖和资产不可转移，不等于事故原因、损失追回或全部资产恢复已独立验证。
 - 推测：事件说明大型平台仍可能产生集中托管和暂停提现风险，同时稳定币发行方、链上冻结、保险基金、公司流动性与储备证明共同影响恢复能力。
-- 待验证假设：完整攻击路径、独立调查结果、最终追回金额、100% 全资产补足、提现全面恢复及长期用户留存影响。
+- 待验证假设：完整攻击路径、独立调查与执法归因、冻结资产的最终处置、最终追回金额、100% 全资产补足、提现全面恢复及长期用户留存影响。
 
 #### Why It Matters to Sykka
 该事故对 Sykka 的合作方尽调、热钱包限额、密钥与审批、流动性储备、提现降级、稳定币冻结和用户补偿机制具有直接参考。应把“冻结”“平台补足”“储备证明”和“追回”分别记录，不能互相替代。
@@ -1678,12 +1749,14 @@ Binance 10 月 30 日确认，其热钱包于 10 月 29 日 20:05 UTC 左右遭�
 #### Open Questions
 - [ ] 独立事后报告确认的攻击路径、责任和整改是什么？｜验证方式：Binance 事后报告、执法机构及独立安全机构｜报告发布时复查。
 - [ ] 剩余资产何时补足，提现何时全面恢复，用户流出与留存影响如何？｜验证方式：官方更新、储备证明和高可信经营数据｜达到 100% 或服务全面恢复时复查。
+- [ ] 超过 15 亿美元冻结 USDT 中有多少完成重发、返还或执法处置？与其他发行方冻结金额是否存在统计重叠？｜验证方式：Tether、执法机构和 Binance 后续披露｜资金处置更新时复查。
 
 #### Sources
 - S1｜[Security Incident Update #2](https://www.binance.com/en/square/post/382966351297065)｜Binance 官方｜发布日期：2026-10-30｜查阅日期：2026-11-06｜支持：事故时间、约 63 亿美元损失、暂停提现、链上冻结、约 80% 覆盖及资金承担承诺｜限制：公司自报；调查未完成，冻结不等于追回。
 - S2｜[Recovery Update #3: 90% of Stolen Assets Replenished](https://www.binance.com/en-TR/support/announcement/detail/1fdf1f61559c401da0435895ffcccb62)｜Binance 官方｜发布日期：2026-10-31｜查阅日期：2026-11-06｜支持：90% 覆盖、十种主要资产及储备快照｜限制：覆盖是平台补足口径，不是追回比例。
 - S3｜[Recovery Update #4: Withdrawals Resume in Phases](https://www.binance.com/en/support/announcement/detail/73911fb819b240f88b88256bdd318eda)｜Binance 官方｜发布日期：2026-11-01｜查阅日期：2026-11-06｜支持：首批提现恢复网络和约 95% 覆盖｜限制：仍为分阶段恢复，未覆盖全部资产和网络。
 - S4｜[Recovery Update #5: October 31st PoR Snapshot Now Fully Verifiable](https://www.binance.com/en/support/announcement/detail/185bd9a4717f44088b3be70287b8237f)｜Binance 官方｜发布日期：2026-11-02｜查阅日期：2026-11-06｜支持：零知识证明生成、指定资产 1:1 核验及剩余约 5%｜限制：快照证明不等于事故损失已追回或所有资产完成补足。
+- S5｜[Tether Freezes Over $1.5 Billion From Binance Hack](https://tether.io/news/tether-freezes-over-1-5-billion-from-binance-hack-keeping-funds-out-of-north-koreas-reach/)｜Tether 官方｜发布日期：2026-11-02｜查阅日期：2026-11-09｜支持：冻结超过 15 亿美元 USDT、约 30 分钟响应及 Tether 转述的 FBI 归因｜限制：发行方自报；冻结不等于追回或返还，本文未提供 FBI 原始归因文件。
 
 ### IND-045｜香港 EnsembleTX 升级 24/7 代币化存款结算并落地企业产品
 
@@ -1714,6 +1787,39 @@ Binance 10 月 30 日确认，其热钱包于 10 月 29 日 20:05 UTC 左右遭�
 #### Sources
 - S1｜[HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/)｜香港金融管理局｜发布日期：2026-11-02｜查阅日期：2026-11-06｜支持：24/7 代币化央行货币结算、12 家银行、20 家行业先锋及受控试点范围｜限制：未披露交易量、费用或公众开放计划。
 - S2｜[Standard Chartered launches Tokenised Deposits in Hong Kong](https://www.sc.com/en/press-release/standard-chartered-launches-tokenised-deposits-in-hong-kong/)｜渣打银行官方｜发布日期：2026-11-02｜查阅日期：2026-11-06｜支持：企业产品上线、跨行实时转移、真实交易参与方及未来扩展方向｜限制：仅面向合格企业客户；未披露规模、价格或跨境生产范围。
+
+### IND-046｜Yellow Card 收购 GoMoney 并接入巴西 Pix 本地收付
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-04
+- Last Updated: 2026-11-04
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+Yellow Card 11 月 4 日宣布，已于 10 月完成对巴西虚拟资产服务商 GoMoney 的收购，GoMoney 成为其全资子公司并继续由原团队管理。该交易使 Yellow Card 在巴西建立直接运营主体，并向客户增加以巴西雷亚尔通过 Pix 进行本地收款和付款、再与稳定币结算、资金管理及流动性服务连接的能力。[S1]
+
+GoMoney 已依据巴西相关法律与央行规则提交虚拟资产服务商授权申请，目前在过渡制度下运营；正式授权仍待巴西央行审查，不能将申请写成已获牌照。[S1]
+
+#### Timeline
+- 2026-10｜Yellow Card 完成对 GoMoney 的收购；精确交割日未披露。[S1]
+- 2026-11-04｜Yellow Card 正式公布收购、本地 Pix 收付款能力及 GoMoney 的监管申请状态。[S1]
+
+#### Current Assessment
+- 事实：收购完成、全资子公司、本地 BRL 收付及 Pix 能力由 Yellow Card 官方确认；GoMoney 的正式 VASP 授权仍在申请中。
+- 推测：稳定币支付基础设施正在通过收购本地主体，把跨境稳定币结算与本地即时支付网络纵向整合，减少单纯依赖外部出金合作方。
+- 待验证假设：首批客户、实际开放时间、Pix 交易限额与费用、交易量、许可获批及巴西业务对拉美网络的增量。
+
+#### Why It Matters to Sykka
+该事件展示了“稳定币资金 → 本地兑换与合规主体 → Pix → 巴西银行账户或收款人”的分发路径。Sykka 规划本地出金时应同时比较支付网络、监管主体、流动性和运营控制，不只比较支持的区块链或国家数量。
+
+#### Open Questions
+- [ ] GoMoney 的正式 VASP 授权何时获批，批准范围和附带条件是什么？｜验证方式：巴西央行与 Yellow Card 官方披露｜监管决定发布时复查。
+- [ ] Pix 收付款的客户开放范围、限额、费用、SLA 和实际交易量如何？｜验证方式：产品文档、客户案例与经营披露｜出现生产数据时复查。
+
+#### Sources
+- S1｜[Yellow Card Acquires GoMoney, Establishing Direct Operations in Brazil](https://yellowcard.io/blog/yellow-card-acquires-gomoney-establishing-direct-operations-in-brazil)｜Yellow Card 官方｜发布日期：2026-11-04｜查阅日期：2026-11-09｜支持：收购完成、全资子公司、巴西直接运营、BRL 与 Pix 收付款、稳定币结算及监管申请状态｜限制：未披露收购价格、精确交割日、产品开放时间、费率、限额、客户或交易量；正式 VASP 授权尚未获批。
 
 ### Active Signal 复制模板
 
