@@ -4,7 +4,7 @@ Competitive Intelligence：Daily Intelligence → Weekly Maintenance → Event T
 
 V2：Tracker 是证据 / 长期记忆层；[月报](monthly/README.md)是阶段性判断层。Tracker 只保留当前判断、观察重点和事件证据，不追加日报全文或周维护日志。已有首轮扫描记录作为初始化证据保留。
 
-- 创建：2026-09-07；最近维护：2026-11-09（补充维护截至 2026-11-09 的可访问日报，事件窗口至 2026-11-08：新增 RD-007、KA-004、IND-046；更新 IND-019、IND-044；复核既有 Active Signals）。
+- 创建：2026-09-07；最近维护：2026-11-16（补充维护 2026-11-10 至 2026-11-16 的可访问日报，事件窗口为 2026-11-09 至 2026-11-15：新增 IND-047 至 IND-057；更新 IND-009、IND-023；无关闭；复核既有 Active Signals）。
 - 时间口径：Asia/Shanghai；日期 YYYY-MM-DD，来源时间保留原时区。
 - 节奏：每日发现与去重，每周五沉淀过去 7 天日报及全部 Active Signals。
 - 入库：P0 和值得持续跟踪的 P1；P2 默认过滤。
@@ -527,20 +527,21 @@ dtcpay 同时覆盖 stablecoin / fiat 收款、余额、卡消费和商户场景
 - Priority: P0
 - Status: Confirmed
 - First Seen: 2026-09-22
-- Last Updated: 2026-09-22
+- Last Updated: 2026-11-12
 - Monthly Review: 无（尚无已核验的月报引用）
-- 本轮判定：NEW
+- 本轮判定：UPDATE（SoFiUSD 新增 Polygon 网络及 Polygon Open Money Stack 接入）
 
 #### What Happened
 SoFi 与 Mastercard 9 月 22 日宣布，SoFi Bank 的借记卡和信用卡项目已上线使用 SoFiUSD 的稳定币结算，并正在把完整卡项目迁移到该结算方式。公告称该项目预计处理超过 250 亿美元年化交易量；该数字是前瞻预期，不是已完成的稳定币结算量。[S1]
 
 #### Timeline
 - 2026-09-22｜SoFiUSD 在 SoFi Bank 借记卡和信用卡项目中上线链上结算，完整卡项目开始迁移。[S1]
+- 2026-11-12｜Polygon Labs 宣布 SoFiUSD 已在 Polygon 上线，加入既有 Ethereum、Solana 支持；SoFi App 用户可买入、卖出、持有和转换，企业可通过 Polygon Open Money Stack 接入。[S2]
 
 #### Current Assessment
-- 事实：稳定币结算已在 SoFi 卡项目上线，SoFiUSD 由受 OCC 监管的 national bank 发行；250 亿美元为项目年化交易量预期。
-- 推测：受监管银行发行稳定币与全球卡网络开始从试验进入生产结算，可能压缩结算时间并扩大银行发行稳定币的支付用途。
-- 待验证假设：迁移完成比例、真实稳定币结算量、结算成本、商户覆盖及对跨境支付和汇款的后续扩展。
+- 事实：稳定币结算已在 SoFi 卡项目上线，SoFiUSD 由受 OCC 监管的 national bank 发行；250 亿美元为项目年化交易量预期。Polygon 合作方已确认 SoFiUSD 新增第三条网络并接入 Open Money Stack；17M+ 是 SoFi App 总会员口径，不是 SoFiUSD 或 Polygon 活跃用户数。
+- 推测：受监管银行发行稳定币正在同时扩展卡网络结算和多链用户 / 企业分发入口，可能降低接入摩擦，但尚不能证明真实采用。
+- 待验证假设：卡项目迁移完成比例、各链实际供应与交易量、结算成本、跨链流动性、商户覆盖及后续跨境功能仍未知。
 
 #### Why It Matters to Sykka
 银行、稳定币发行与卡网络结算被整合进同一生产链路，强化了 Stablecoin Distribution Infrastructure 的竞争方向。Sykka 应分别比较发行主体、结算效率、商户侧体验和单位经济性，不能把项目总交易量直接当作稳定币采用量。
@@ -548,9 +549,11 @@ SoFi 与 Mastercard 9 月 22 日宣布，SoFi Bank 的借记卡和信用卡项�
 #### Open Questions
 - [ ] 完整卡项目迁移何时完成，实际由 SoFiUSD 结算的金额和占比是多少？｜验证方式：SoFi / Mastercard 后续经营披露｜月结复查。
 - [ ] 商户即时到账、零成本提现及后续跨境场景的开放范围和经济性是什么？｜验证方式：产品条款、商户案例与财报｜出现正式产品披露时复查。
+- [ ] Polygon 上的实际供应、转账量、流动性及企业接入客户是多少？｜验证方式：SoFi / Polygon 数据、链上合约与客户案例｜出现量化采用数据时复查。
 
 #### Sources
 - S1｜[SoFi Becomes First National Bank to Go Live with Stablecoin Settlement across Mastercard’s Global Payments Network](https://investors.sofi.com/news/news-details/2026/SoFi-Becomes-First-National-Bank-to-Go-Live-with-Stablecoin-Settlement-across-Mastercards-Global-Payments-Network/default.aspx)｜SoFi 与 Mastercard 联合公告 / SoFi 投资者关系｜发布日期：2026-09-22｜查阅日期：2026-09-28｜支持：生产上线、完整卡项目迁移、SoFiUSD 发行主体及超过 250 亿美元年化交易量预期｜限制：公司声明；交易量为前瞻预期，未披露实际稳定币结算金额、成本或迁移完成度。
+- S2｜[SoFiUSD Is Now Live on Polygon Chain](https://polygon.technology/blog/sofiusd-lands-on-polygon)｜Polygon Labs 官方 / 合作方公告｜发布日期：2026-11-12｜查阅日期：2026-11-16｜支持：Polygon 上线、既有网络、App 能力和 Open Money Stack 接入｜限制：17M+ 为 SoFi 总会员口径；未披露 Polygon 实际用户、交易量或流动性。
 
 ### IND-010｜Reap 与 Visa 将稳定币信用卡项目扩展至 100+ 市场
 
@@ -1155,9 +1158,9 @@ Qivalis 10 月 14 日宣布获得荷兰央行电子货币机构许可，具备�
 - Priority: P1
 - Status: Confirmed
 - First Seen: 2026-10-15
-- Last Updated: 2026-10-29
+- Last Updated: 2026-11-11
 - Monthly Review: 无（尚无已核验的月报引用）
-- 本轮判定：UPDATE（新增 Airtm 钱包和商户场景集成）
+- 本轮判定：UPDATE（新增 Airtm 集成方向，并确认 Mastercard Move 本地银行出金首批 11 种货币开放）
 
 #### What Happened
 Mastercard 与 BVNK 10 月 15 日上线 Mastercard Global Money Platform，通过单一 API 提供法币和稳定币多币种账户、实时兑换、稳定币关联卡、Mastercard Move 本地银行出金及 Treasury 能力。平台已可通过 BVNK 获取；Nuvei、Marqeta、Ontop、Beem 和 Almond FinTech 列为首批集成方。40 多种货币、200 多个国家和地区的出金覆盖是 2027 年目标，不是当前覆盖。[S1]
@@ -1165,11 +1168,12 @@ Mastercard 与 BVNK 10 月 15 日上线 Mastercard Global Money Platform，通�
 #### Timeline
 - 2026-10-15｜平台正式发布并可通过 BVNK 获取，公布首批集成方和后续覆盖目标。[S1]
 - 2026-10-29｜Airtm 与 BVNK 宣布通过 Airtm Connect 集成：计划让 Airtm 用户使用钱包余额向 BVNK 网络的参与商户付款，并增加充值和收款路径；合作将使用 Stellar，公告未披露已完成生产上线的国家和商户范围。[S2]
+- 2026-11-11｜BVNK 发布使用说明，确认稳定币余额经 Mastercard Move 自动转换并汇入本地银行账户，首批支持 11 种高需求货币，计划于 2027 年扩展至 40+；可通过 API 或 merchant portal 发起。[S3]
 
 #### Current Assessment
-- 事实：平台、模块和当前可获取状态由 Mastercard 官方确认；Airtm 与 BVNK 已确认具体集成方向，但公告使用未来时态描述用户付款能力，不能视为全面生产开放。
+- 事实：平台、模块和当前可获取状态由 Mastercard 官方确认；Airtm 与 BVNK 已确认具体集成方向，但公告使用未来时态描述用户付款能力。BVNK 后续确认本地银行出金的首批 11 种货币和发起方式，仍未披露完整货币清单、国家或交易规模。
 - 推测：大型卡组织正把账户、稳定币、兑换、消费和出金整合为统一分发层，并通过现有新兴市场钱包获得终端分发入口。
-- 待验证假设：Airtm 集成的上线时间、首批国家、参与商户、实际交易规模，以及平台各模块的当前覆盖、费用和经济性。
+- 待验证假设：Airtm 集成的上线时间、首批国家、参与商户、实际交易规模，以及本地银行出金各货币的国家、费用、到账 SLA 和经济性。
 
 #### Why It Matters to Sykka
 这与 Sykka 的资金分发链路高度重叠。竞争比较需要下钻真实开放范围和接入成本，不能把 2027 年目标当当前能力。
@@ -1177,10 +1181,12 @@ Mastercard 与 BVNK 10 月 15 日上线 Mastercard Global Money Platform，通�
 #### Open Questions
 - [ ] 首批客户哪些已进入生产，各模块真实覆盖与定价如何？｜验证方式：产品文档、客户公告与实测｜出现客户上线时复查。
 - [ ] Airtm 集成何时开放，首批国家、商户及充值路径是什么？｜验证方式：Airtm、BVNK 产品公告与实测｜正式上线时复查。
+- [ ] 首批 11 种货币、对应国家、费用、限额和到账时效是什么？｜验证方式：BVNK 产品文档、API 与客户实测｜完整清单或条款公开时复查。
 
 #### Sources
 - S1｜[Mastercard and BVNK Launch Global Money Platform to Power a Multi-Money World](https://www.mastercard.com/global/en/news-and-trends/press/2026/october/mastercard-and-bvnk-launch-global-money-platform-to-power-a-mult.html)｜Mastercard 官方｜发布日期：2026-10-15｜查阅日期：2026-10-19｜支持：上线、模块、首批集成方和目标范围｜限制：未披露完整当前覆盖、交易量或价格。
 - S2｜[Airtm and BVNK partner to expand wallet-native payments to emerging markets](https://www.bvnk.com/press/airtm-and-bvnk-partner-to-expand-wallet-native-payments-to-emerging-markets)｜BVNK / Airtm 合作公告｜发布日期：2026-10-29｜查阅日期：2026-11-06｜支持：合作、Airtm Connect、钱包商户支付方向、充值和收款路径及 Stellar｜限制：未披露生产上线时间、国家、商户、费率或交易量。
+- S3｜[Pay out to local bank accounts from stablecoin balances on BVNK](https://www.bvnk.com/blog/pay-out-to-local-bank-accounts-from-stablecoin-balances-on-bvnk)｜BVNK 官方｜发布日期：2026-11-11｜查阅日期：2026-11-16｜支持：Mastercard Move 本地银行出金流程、API / merchant portal 入口、首批 11 种货币及 2027 年 40+ 目标｜限制：未披露完整首批清单、国家、费率或交易量。
 
 ### IND-024｜Stripe 与 Plasma 合作开发多币种稳定币卡
 
@@ -1820,6 +1826,343 @@ GoMoney 已依据巴西相关法律与央行规则提交虚拟资产服务商授
 
 #### Sources
 - S1｜[Yellow Card Acquires GoMoney, Establishing Direct Operations in Brazil](https://yellowcard.io/blog/yellow-card-acquires-gomoney-establishing-direct-operations-in-brazil)｜Yellow Card 官方｜发布日期：2026-11-04｜查阅日期：2026-11-09｜支持：收购完成、全资子公司、巴西直接运营、BRL 与 Pix 收付款、稳定币结算及监管申请状态｜限制：未披露收购价格、精确交割日、产品开放时间、费率、限额、客户或交易量；正式 VASP 授权尚未获批。
+
+### IND-047｜PNC 与 Coinbase 试点企业 USDC 收款并自动入账美元
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-10
+- Last Updated: 2026-11-09
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（与 IND-005 的社区金融机构接入不同，本事件是 PNC 企业客户收款试点）
+
+#### What Happened
+PNC Bank 11 月 9 日宣布，向符合条件的 Corporate & Institutional Banking 客户有限开放企业 USDC 收款试点。客户可在 Ethereum 接收 USDC，Coinbase Payment products 提供底层能力；USDC 以 1:1 自动转换为美元并存入指定 PNC 存款账户。[S1]
+
+#### Timeline
+- 2026-11-09｜PNC 发布公告并开始面向有限合格客户试点。[S1]
+
+#### Current Assessment
+- 事实：PNC 官方确认有限试点、Ethereum 上的 USDC 收款、自动换成美元及银行账户入账；Confirmed 仅适用于这一披露范围。
+- 推测：传统银行可借助第三方稳定币基础设施增加企业跨境收款入口，不必自行发行稳定币。
+- 待验证假设：试点客户数、实际交易量、费用、到账时效、扩展时间及其他资产或网络均未披露；1:1 转换不代表全流程零费用。
+
+#### Why It Matters to Sykka
+该链路把稳定币收款、法币兑换和银行账户入账连接起来，可用于比较 Sykka 稳定币账户与法币出金方案的用户暴露层、合作方分工和合规边界。
+
+#### Open Questions
+- [ ] 何时从有限试点扩大、实际覆盖哪些企业客户和地区？｜核验 PNC、Coinbase 后续公告及产品条款｜出现开放范围或量化数据时复查。
+- [ ] 手续费、结算时效、退款及合规责任如何分配？｜核验正式服务说明和客户协议｜条款公开时复查。
+
+#### Sources
+- S1｜[PNC Bank Launches Incoming Stablecoin Payments for Corporate and Institutional Banking Clients](https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients)｜PNC 官方｜发布 2026-11-09，查阅 2026-11-16｜支持有限试点、资产、网络、自动兑换及入账方式；限制：公司公告，未披露费用、客户数或交易量。
+
+### IND-048｜Wirex 接入 Aurora Intents 跨链自动充值能力
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-11
+- Last Updated: 2026-11-10
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（与 IND-007 的 Wirex One 在 Arc 上线为不同能力）
+
+#### What Happened
+Wirex 宣布将 Aurora Intents Deposits 接入其稳定币基础设施，供合作伙伴选择集成。合作伙伴用户可从 30 多个支持网络充值；系统检测来源链，经 NEAR Intents 路由并在需要时转换资产后入账。每个账户及目标资产获得可复用的静态充值地址；EVM 网络可共用一个地址，Solana、Tron 等非 EVM 网络仍使用各自地址。[S1]
+
+#### Timeline
+- 2026-11-10｜Wirex 发布集成说明；日报首次发现并记录该日期。[S1]
+
+#### Current Assessment
+- 事实：官方页面确认已完成基础设施集成，但这是面向合作伙伴的可选能力，不等于所有 Wirex 用户或合作伙伴已启用。
+- 推测：跨链自动路由可降低用户选错网络和手动换币的摩擦，但也引入求解器、跨链路由和转换环节风险。
+- 待验证假设：尚未披露实际接入合作伙伴、费用、到账时效、滑点、失败率及资产恢复机制。
+
+#### Why It Matters to Sykka
+Sykka 的充值体验需要同时权衡网络覆盖、错误网络损失、转换透明度和集成成本。该方案提供了“多链入口、统一目标余额”的基础设施参照。
+
+#### Open Questions
+- [ ] 哪些合作伙伴已经启用、支持的资产与网络完整清单是什么？｜核验 Wirex 文档和合作方上线公告｜首次商业接入时复查。
+- [ ] 费用、滑点、到账 SLA、失败及退款机制如何？｜核验 API 文档、产品条款和实际交易测试｜条款公开或出现量化数据时复查。
+
+#### Sources
+- S1｜[Wirex Adds Aurora Intents, Letting Partners’ Users Fund Accounts From Any Chain](https://www.wirexapp.com/post/wirex-adds-aurora-intents-letting-partners-users-fund-accounts-from-any-chain)｜Wirex 官方｜发布 2026-11-10，查阅 2026-11-16｜支持集成范围、地址机制、自动路由与可选接入；限制：查阅时页面后续返回 404，保留已取得正文，未取得费用和生产数据。
+
+### IND-049｜WasabiCard 推出 100+ 市场本地发卡解决方案
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-12
+- Last Updated: 2026-11-11
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+WasabiCard 11 月 11 日宣布推出 Local Issuing Solution，称企业可通过单一 API 在 100 多个市场构建和管理本地卡项目，连接当地 BIN、Visa / Mastercard 消费者及企业卡项目、卡生命周期和消费控制，并支持以 USDT、USDC、Open USD 等稳定币为项目资金或结算来源。[S1]
+
+#### Timeline
+- 2026-11-11｜公司新闻稿宣布解决方案推出。[S1]
+
+#### Current Assessment
+- 事实：公司发布了上述产品方案；Confirmed 仅确认公司公告及其明确描述，不把“100+ 市场”解释为所有市场均已实际发卡。
+- 推测：稳定币卡基础设施正在从单一跨境卡扩展为本地 BIN、多市场合规和白标运营的组合能力。
+- 待验证假设：具体 BIN 国家、发卡机构、实际开放市场、费用、授权成功率及累计经营数据均缺少独立核验。
+
+#### Why It Matters to Sykka
+本地 BIN 可能影响授权成功率、外汇成本和市场进入速度。Sykka 选择发卡合作伙伴时，需要把“宣布覆盖”拆成可签约、可发卡、可交易和已规模运营四个层次。
+
+#### Open Questions
+- [ ] 100+ 市场中哪些已可签约并实际发卡，具体 BIN 与发卡机构是什么？｜核验地区清单、合作机构公告和客户案例｜清单或首批客户公开时复查。
+- [ ] 稳定币资金流、结算责任、费率和授权表现如何？｜核验合同、API 文档和量化运营披露｜取得正式条款时复查。
+
+#### Sources
+- S1｜[WasabiCard 推出 Local Issuing Solution](https://prtimes.jp/main/html/rd/p/000000016.000189471.html)｜WSCD SOLUTION PTE. LTD 公司新闻稿 / PR Times｜发布 2026-11-11，查阅 2026-11-16｜支持产品发布、100+ 市场、自述能力及支持资产；限制：公司自报，未取得地区清单、合作发卡行或独立运营验证。
+
+### IND-050｜Visa 与 Anchorage 将 USDPT 纳入 VisaNet 稳定币结算
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-13
+- Last Updated: 2026-11-12
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（USDPT 既有发行不是新事件，本次新增事实是 VisaNet 结算支持）
+
+#### What Happened
+The Block 依据 Anchorage Digital 向媒体提供的声明报道，Visa 与符合条件的合作伙伴现在可使用 Western Union 的 USDPT 结算 VisaNet 义务。USDPT 由 Anchorage Digital Bank 发行；双方同时建立评估其他 Anchorage 发行稳定币的合作框架。[S1]
+
+#### Timeline
+- 2026-05-04｜Western Union 先前推出 USDPT；仅作事件背景，不作为本轮新增。[S2]
+- 2026-11-12｜Anchorage 与 Visa 的新增结算支持经 The Block 报道并包含双方具名表述。[S1]
+
+#### Current Assessment
+- 事实：可靠媒体取得 Anchorage 声明，并引述 Visa 负责人确认 USDPT 作为结算选项；Confirmed 仅适用于该有限范围。Visa、Anchorage、Western Union 的公开新闻页未取得完整原始稿。
+- 推测：卡组织的稳定币结算资产正从少数通用稳定币扩展到受监管银行为特定品牌发行的稳定币。
+- 待验证假设：未披露实际参与机构、结算链、交易量、费用或首笔生产结算；后续其他 Anchorage 发行稳定币仍只是评估框架。
+
+#### Why It Matters to Sykka
+该事件说明卡网络结算能力不仅取决于稳定币品牌，也可能取决于发行银行和结算框架。Sykka 评估卡合作方时应关注可用结算资产、预存要求、资金效率及发行方切换成本。
+
+#### Open Questions
+- [ ] 首批实际使用 USDPT 结算的机构、链和交易规模是什么？｜核验 Visa、Anchorage、Western Union 后续公告及结算数据｜首笔生产披露时复查。
+- [ ] 哪些其他 Anchorage 发行稳定币会进入评估或上线？｜核验双方公告｜新增资产或时间表公布时复查。
+
+#### Sources
+- S1｜[Visa adds Western Union's USDPT stablecoin to its settlement network in Anchorage tie-up](https://www.theblock.co/news/business/2026-11-12-visa-adds-western-unions-usdpt-stablecoin-to-its-settlement-network-in-anchorage-tie-up-438520)｜The Block / Anchorage 向媒体提供的声明｜发布 2026-11-12，查阅 2026-11-16｜支持 USDPT 结算选项、适用对象及后续评估框架；限制：未取得公开原始稿、参与方和生产交易数据。
+- S2｜[Western Union Launches USDPT on Solana](https://ir.westernunion.com/news/archived-press-releases/press-release-details/2026/Western-Union-Launches-USDPT-on-Solana-Advancing-Regulated-Digital-Infrastructure-for-Global-Payments/default.aspx)｜Western Union 官方｜发布 2026-05-04，查阅 2026-11-16｜仅支持 USDPT 既有发行背景，不支持本轮 VisaNet 新增事实。
+
+### IND-051｜Wirex 推出具独立账户、卡和钱包的 Navoka AI 支付代理
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-13
+- Last Updated: 2026-11-12
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+Wirex 11 月 12 日宣布推出 Navoka AI 支付代理，每个代理拥有与用户个人账户隔离的独立 IBAN、借记卡及 USDC / EURC 钱包。用户可设置商户、金额、每日上限和国家规则，超出规则的交易等待批准；产品还提供一键冻结和支付审计记录。目前仅限邀请使用。[S1][S2]
+
+#### Timeline
+- 2026-11-12｜Wirex 在 Full Stack London 宣布 Navoka，并以邀请制开放。[S1]
+
+#### Current Assessment
+- 事实：公司发布和产品页面确认邀请制上线及核心账户、钱包、卡和控制能力；Confirmed 不代表大规模开放或已验证安全效果。
+- 推测：稳定币账户、卡与 AI Agent 权限控制开始形成可用产品，长期可能把支付执行从用户操作扩展到受规则约束的代理。
+- 待验证假设：适用地区、用户数、交易成功率、完整费用、风控效果和争议责任尚未披露。
+
+#### Why It Matters to Sykka
+独立子账户、消费规则、审批、冻结和审计记录，是支持未来代理支付的基础能力。短期不构成 Sykka 核心竞争判断变化，但值得作为账户与权限架构的雷达信号。
+
+#### Open Questions
+- [ ] 邀请范围、适用地区、账户与卡的法律提供方是什么？｜核验 Navoka 条款、Wirex 帮助中心和地区清单｜公开开放时复查。
+- [ ] 代理误付、退款、拒付、密钥或模型风险由谁承担？｜核验产品条款、事故披露和实际测试｜条款或案例出现时复查。
+
+#### Sources
+- S1｜[Wirex Launches Navoka, an AI Agent That Pays From Its Own Bank Account and Card](https://www.prnewswire.com/news-releases/wirex-launches-navoka-an-ai-agent-that-pays-from-its-own-bank-account-and-card-302938065.html)｜Wirex 公司新闻稿 / PR Newswire｜发布 2026-11-12，查阅 2026-11-16｜支持邀请制上线、独立账户与卡、控制及审计能力；限制：公司自报，未披露使用规模或独立安全测试。
+- S2｜[Navoka 产品页](https://navoka.com/)｜Navoka / Wirex 官方｜发布日期未标，查阅 2026-11-16｜支持当前产品描述、账户隔离、支持入口和控制方式；限制：营销与帮助信息，不是独立运营验证。
+
+### IND-052｜Griffin 完成 2,000 万美元 Series B 并规划发卡与稳定币服务
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-13
+- Last Updated: 2026-11-12
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+英国持牌银行 Griffin 11 月 12 日宣布完成由 Octagon Partners 领投的 2,000 万美元 Series B，投后估值超过 1 亿美元。资金将支持公司走向盈利，并扩展至品牌化消费者及企业借记卡、后续信用卡、稳定币储备服务和链上跨境支付能力；这些新增能力属于路线图，不是已全部上线。[S1]
+
+#### Timeline
+- 2026-11-12｜Griffin 官方披露融资、估值和产品扩展方向。[S1]
+
+#### Current Assessment
+- 事实：融资及用途由 Griffin 官方确认；公司称当前服务 80 多家公司、30 多万底层客户并年处理近 1,000 万笔支付，但数据主要来自公司自报且部分财务数据未经审计。
+- 推测：持牌银行正在把账户、支付、发卡、稳定币储备与链上跨境支付整合为统一嵌入式金融基础设施。
+- 待验证假设：发卡和稳定币服务尚未披露上线时间、费率、开放市场或实际交易量。
+
+#### Why It Matters to Sykka
+Griffin 展示了银行型合作方把多项能力整合到单一平台的方向，可能影响 Sykka 的供应商数量、集成成本、资金责任和市场扩展路径。
+
+#### Open Questions
+- [ ] 借记卡、信用卡、稳定币储备和链上支付分别何时上线？｜核验 Griffin 产品发布、牌照范围及客户案例｜首个能力正式开放时复查。
+- [ ] 稳定币储备的资产、客户类型、司法辖区和费用是什么？｜核验产品条款及监管披露｜正式服务说明公开时复查。
+
+#### Sources
+- S1｜[Griffin announces Series B to add cards and stablecoin payments capabilities](https://griffin.com/blog/series-b-announcement)｜Griffin 官方｜发布 2026-11-12，查阅 2026-11-16｜支持融资金额、估值、用途和公司自报经营规模；限制：新增卡和稳定币能力多属计划，未经审计数据已在原文标注。
+
+### IND-053｜DCS DeCard 与 Visa 将稳定币卡合作扩展至 70+ 市场
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-14
+- Last Updated: 2026-11-12
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（日报于 11 月 14 日发现，原始公告日期为 11 月 12 日）
+
+#### What Happened
+DCS DeCard 11 月 12 日宣布扩大与 Visa 的合作，把稳定币关联卡发行能力从亚太扩展至欧洲、中东、非洲及拉丁美洲的 70 多个市场。合作同时支持面向合作伙伴的 Cards-as-a-Service，以及 DeCard Business Account 中面向合格国际市场的稳定币企业 Visa 卡和费用管理能力。[S1]
+
+#### Timeline
+- 2026-11-12｜DCS DeCard 官方发布合作扩展公告并引述 Visa 亚太数字货币负责人。[S1]
+- 2026-11-14｜日报发现该事件；媒体报道日期不改写原始事件日期。
+
+#### Current Assessment
+- 事实：公司官方页面及 Visa 负责人具名表述支持合作扩展与两类能力；Confirmed 不代表 70 多个市场均已可即时发卡。
+- 推测：稳定币卡基础设施竞争正从单一卡产品扩展到白标发卡、企业费用管理和多地区运营。
+- 待验证假设：具体国家、BIN、发卡机构、费率、客户数和实际卡交易规模未披露。
+
+#### Why It Matters to Sykka
+该方案与 Sykka 的卡产品和发卡合作伙伴选择直接相关。需要比较多市场覆盖的实际开放层级、企业卡功能、资金来源和成本结构，而不是只比较宣布覆盖的国家数量。
+
+#### Open Questions
+- [ ] 70+ 市场的实际开放清单、BIN 和发卡机构是什么？｜核验 DCS / Visa 地区公告、申请页面和客户案例｜清单公开或首批项目上线时复查。
+- [ ] CaaS 与企业卡的费率、稳定币资金路径和合规责任如何？｜核验合同、条款和 API 文档｜正式条款公开时复查。
+
+#### Sources
+- S1｜[DCS DeCard Expands Global Collaboration with Visa](https://www.thedecard.com/en/business/resources/news/dcs-decard-visa-global-expansion)｜DCS DeCard 官方｜发布 2026-11-12，查阅 2026-11-16｜支持合作范围、70+ 市场、CaaS 和企业卡方向，并包含 Visa 负责人具名表述；限制：公司公告，未披露市场清单和运营规模。
+
+### IND-054｜RCBC 美元虚拟账户接入稳定币跨境收款
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-14
+- Last Updated: 2026-11-13
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（既有美元虚拟账户的稳定币收款能力扩展）
+
+#### What Happened
+RCBC 与 Meridian 将 RCBC Pulz U.S. Virtual Account 扩展至稳定币收款。官方产品页确认账户可接收稳定币并在数分钟内入账美元，当前免收稳定币入账费；两家菲律宾行业媒体依据银行公告补充，当前支持从美国通过 Ethereum、Polygon、Base 发送 USDC 或 USDT，由 Meridian 及其美国合作方自动转换为美元余额，用户不直接持有稳定币。[S1][S2][S3]
+
+#### Timeline
+- 2025-11｜RCBC 与 Meridian 先前上线美元虚拟账户，支持 ACH 与 Fedwire；仅作背景。[S2]
+- 2026-11-13｜稳定币收款扩展由两家行业媒体报道，RCBC 当前产品页已显示对应能力。[S1][S2][S3]
+
+#### Current Assessment
+- 事实：RCBC 官方页面确认稳定币入账、美元余额、预计数分钟到账及当前费用；资产和网络细节来自两家媒体对银行公告的转述及双方负责人具名表述。
+- 推测：银行可在用户不直接管理加密资产的情况下，把稳定币跨境收款嵌入美元账户与本地法币兑换链路。
+- 待验证假设：官方产品页未标更新时间，也未列出资产及网络清单；实际到账、兑换汇率、限额、退款和交易规模仍待验证。
+
+#### Why It Matters to Sykka
+该链路连接美国付款方、稳定币传输、美元账户和菲律宾比索出金，适合比较 Sykka 面向自由职业者、工资和跨境收款场景的用户体验与底层责任划分。
+
+#### Open Questions
+- [ ] RCBC 官方何时公开资产、网络、发送方资格和完整限额？｜核验产品页、条款及银行公告｜页面或条款更新时复查。
+- [ ] 实际到账时效、失败退款、汇率和 Meridian / RCBC 责任如何？｜核验用户协议、交易测试及后续披露｜取得正式条款或量化数据时复查。
+
+#### Sources
+- S1｜[RCBC U.S. Virtual Account](https://www.rcbc.com/us-virtual-account)｜RCBC 官方｜发布日期未标，查阅 2026-11-16｜支持稳定币收款、美元余额、数分钟到账、当前费用及 Meridian KYC；限制：页面未标更新时间，也未列出资产和网络。
+- S2｜[Filipino Freelancers Can Now Get Paid 24/7 via Stablecoins](https://bitpinas.com/fintech/rcbc-pulz-stablecoin/)｜BitPinas｜发布 2026-11-13，查阅 2026-11-16｜支持 USDC / USDT、Ethereum / Polygon / Base、自动转换及双方负责人表述；限制：媒体转述银行公告，未链接完整原始稿。
+- S3｜[RCBC Pulz US Virtual Account Now Accepts Stablecoin Transfers](https://fintechnews.ph/74408/crypto/rcbc-pulz-us-virtual-account-stablecoin-transfers/)｜Fintech News Philippines｜发布 2026-11-13，查阅 2026-11-16｜交叉支持资产、网络、自动转换和用户不直接持币；限制：媒体转述，未取得完整原始公告。
+
+### IND-055｜Visa 将 Monad 加入稳定币结算网络
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-11
+- Last Updated: 2026-11-10
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（日报最初因未取得充分原始确认暂缓，周维护取得 Monad 官方公告及 Visa 负责人具名表述后入库）
+
+#### What Happened
+Monad Foundation 11 月 10 日宣布，Visa 已将 Monad 加入其稳定币结算网络，参与计划的发卡行和收单机构可选择通过 Monad 以稳定币结算 Visa 义务。公告包含 Visa 全球链上合作负责人具名表述；隐私功能仍描述为未来数月计划，不视为已上线。[S1]
+
+#### Timeline
+- 2026-11-10｜Monad Foundation 发布公告，并由 Visa 负责人确认新增结算网络选项。[S1]
+
+#### Current Assessment
+- 事实：合作方官方公告及 Visa 负责人具名表述支持 Monad 已成为结算网络选项；Confirmed 不代表所有 Visa 合作伙伴已启用或已有显著交易量。
+- 推测：Visa 稳定币结算正继续多链化，以扩大机构结算的网络选择。
+- 待验证假设：首批参与机构、支持稳定币、实际结算量、费用及隐私功能上线时间未披露；公告中的 Visa 结算运行率为公司口径。
+
+#### Why It Matters to Sykka
+卡网络的稳定币结算能力正在从单一链扩展为多链基础设施。Sykka 评估发卡或结算合作方时，应关注实际可用链、流动性、隐私、资金预存与运营复杂度。
+
+#### Open Questions
+- [ ] 首批使用 Monad 结算的发卡行、收单机构及稳定币是什么？｜核验 Visa、Monad 客户公告及链上数据｜首笔生产案例出现时复查。
+- [ ] 隐私功能、费用和结算 SLA 何时明确？｜核验产品文档和后续发布｜功能或条款公开时复查。
+
+#### Sources
+- S1｜[Monad Joins Visa’s Stablecoin Settlement Program](https://www.globenewswire.com/news-release/2026/11/10/3399913/0/en/monad-joins-visa-s-sstablecoin-settlement-program.html)｜Monad Foundation 公司新闻稿 / GlobeNewswire｜发布 2026-11-10，查阅 2026-11-16｜支持 Monad 加入、适用参与方及 Visa 负责人表述；限制：未取得 Visa 独立新闻页，未披露首批机构或交易量，隐私功能仍属计划。
+
+### IND-056｜Rain 推出面向 AI Agent 的 Agent Vaults 支付基础设施
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-12
+- Last Updated: 2026-11-10
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（日报后续报道按日期过滤，但原始发布落在本次维护窗口）
+
+#### What Happened
+Rain 11 月 10 日推出 Agent Vaults，允许合作伙伴在 AI Agent 中嵌入由用户预先注资的余额、规则和 scoped cards。Vault 可通过银行转账、卡或稳定币充值；Agent 可在余额和用户规则内收款、消费或出金。公司称卡可用于 200 个国家和地区的 1.75 亿商户，并可向 80 多个国家的本地银行账户出金；这些覆盖数字为公司自报。[S1]
+
+#### Timeline
+- 2026-11-10｜Rain 发布 Agent Vaults。[S1]
+
+#### Current Assessment
+- 事实：Rain 公司新闻稿确认产品推出、预注资余额、支付控制、scoped cards 及资金入口；Confirmed 仅适用于公司披露范围。
+- 推测：Agent 支付基础设施正在从 tokenized credentials 扩展到独立预注资余额、稳定币资金和本地银行出金的完整资金流。
+- 待验证假设：首批客户、真实 Agent 交易量、适用司法辖区、费率、资金法律属性及争议责任未披露。
+
+#### Why It Matters to Sykka
+Agent Vaults 与 Navoka 展示了两种路径：平台级嵌入式基础设施与面向终端用户的独立 Agent 账户。Sykka 可据此观察账户隔离、权限、审计和稳定币资金如何组合。
+
+#### Open Questions
+- [ ] 哪些合作伙伴已生产接入，适用国家和支付能力是什么？｜核验 Rain 客户公告、产品条款及 API 文档｜首批客户公开时复查。
+- [ ] Vault 余额、卡、退款、拒付和 Agent 误付的责任如何分配？｜核验法律条款及事故案例｜正式条款或案例出现时复查。
+
+#### Sources
+- S1｜[Rain Agent Vaults bring embedded payments to AI agents](https://www.prnewswire.com/news-releases/rain-agent-vaults-bring-embedded-payments-to-ai-agents-302935044.html)｜Rain 公司新闻稿 / PR Newswire｜发布 2026-11-10，查阅 2026-11-16｜支持产品推出、资金入口、规则、scoped cards 与覆盖宣称；限制：公司自报，未披露客户、费率、交易量或完整条款。
+
+### IND-057｜Bottomline 完成企业工作流内首笔 USDC 跨境支付
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-12
+- Last Updated: 2026-11-10
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（日报后续报道按日期过滤，但原始发布落在本次维护窗口）
+
+#### What Happened
+Bottomline 11 月 10 日宣布，已通过 Global Payments Hub 和 Cash Management 平台完成首笔使用 USDC 的跨境稳定币支付。首笔为公司内部转账，用于证明稳定币可在既有企业审批、控制和审计流程中与法币支付共同管理；不代表外部客户已经规模采用。[S1]
+
+#### Timeline
+- 2026-11-10｜Bottomline 完成并披露平台内首笔 USDC 跨境公司内部转账。[S1]
+
+#### Current Assessment
+- 事实：Bottomline 官方确认首笔 live transactions 及企业工作流接入，交易性质为 intra-company transfer；Confirmed 不外推为外部客户全面上线。
+- 推测：稳定币企业支付正在从独立加密工具进入现有财资、审批和审计平台，降低财务团队改变工作流的门槛。
+- 待验证假设：外部客户、支付国家、交易金额、费用、结算链、到账时效和合规责任未披露。
+
+#### Why It Matters to Sykka
+企业侧竞争不只在资金通道，也在现有财务工作流的接入。若 Sykka 扩展 B2B 或创作者工作室场景，应关注审批、对账和审计，而不仅是稳定币转账能力。
+
+#### Open Questions
+- [ ] 首个外部客户和生产用例何时出现？｜核验 Bottomline / Circle 客户公告及案例｜外部客户上线时复查。
+- [ ] 支持链、地区、费用、SLA 和退款流程是什么？｜核验产品文档及服务条款｜正式开放说明出现时复查。
+
+#### Sources
+- S1｜[Bottomline Brings USDC Stablecoin Payments into Enterprise Payment Workflows](https://www.bottomline.com/newsroom/press-releases/bottomline-brings-usdc-stablecoin-payments-enterprise-payment-workflows)｜Bottomline 官方｜发布 2026-11-10，查阅 2026-11-16｜支持首笔 live USDC 支付、公司内部转账及企业工作流接入；限制：未披露金额、链、外部客户、费用或交易规模。
 
 ### Active Signal 复制模板
 
