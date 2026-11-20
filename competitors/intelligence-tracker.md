@@ -4,7 +4,7 @@ Competitive Intelligence：Daily Intelligence → Weekly Maintenance → Event T
 
 V2：Tracker 是证据 / 长期记忆层；[月报](monthly/README.md)是阶段性判断层。Tracker 只保留当前判断、观察重点和事件证据，不追加日报全文或周维护日志。已有首轮扫描记录作为初始化证据保留。
 
-- 创建：2026-09-07；最近维护：2026-11-16（补充维护 2026-11-10 至 2026-11-16 的可访问日报，事件窗口为 2026-11-09 至 2026-11-15：新增 IND-047 至 IND-057；更新 IND-009、IND-023；无关闭；复核既有 Active Signals）。
+- 创建：2026-09-07；最近维护：2026-11-20（补充维护 2026-11-17 至 2026-11-20 的可访问日报，事件窗口为 2026-11-16 至 2026-11-19：新增 IND-058 至 IND-061；更新 IND-028、IND-042；无关闭；复核既有 Active Signals）。
 - 时间口径：Asia/Shanghai；日期 YYYY-MM-DD，来源时间保留原时区。
 - 节奏：每日发现与去重，每周五沉淀过去 7 天日报及全部 Active Signals。
 - 入库：P0 和值得持续跟踪的 P1；P2 默认过滤。
@@ -1310,30 +1310,35 @@ Circle CEO Jeremy Allaire 10 月 16 日向 Reuters 表示，公司正推动进�
 - Priority: P1
 - Status: Confirmed
 - First Seen: 2026-10-15
-- Last Updated: 2026-10-15
+- Last Updated: 2026-11-18
 - Monthly Review: 无（尚无已核验的月报引用）
-- 本轮判定：NEW（既有 2025 试点的生产化进展；此前未在 Tracker 建立独立事件）
+- 本轮判定：UPDATE（美国商业生产后新增亚太区域试点与首个合作方）
 
 #### What Happened
 Visa 10 月 15 日宣布 Visa Direct 稳定币能力从试点进入商业部署，Inyo Global 成为首个把稳定币预充值带入生产的 enabler。合格客户可通过 Inyo 用 USDC 近实时预充值跨境 payout，而不只依赖传统资金窗口；可用性受客户资格和地区限制。[S1]
 
+11 月 18 日，Visa 宣布把该能力扩展至亚太试点，首个合作方为新加坡 dtcpay。dtcpay 将使用受支持的稳定币预充值 Visa Direct 跨境法币 payout，收款人仍收到法币；Visa 明确该阶段为 pilot，币种、国家和开放时间未完整披露。[S2]
+
 #### Timeline
 - 2025-09 至 2025-11｜Visa Direct 公布稳定币预充值与终端稳定币 payout 试点；仅作历史背景。[S1]
 - 2026-10-15｜Inyo Global 成为首个商业生产 enabler，稳定币预充值由试点进入实际运营。[S1]
+- 2026-11-18｜Visa 宣布亚太扩展计划，并以 dtcpay 作为首个试点合作方。[S2]
 
 #### Current Assessment
-- 事实：首个商业生产部署及 Inyo 的角色由 Visa 官方确认。
-- 推测：稳定币正在成为成熟跨境 payout 网络的企业资金管理选项，而不只是前台钱包功能。
-- 待验证假设：生产客户数、交易量、地区、成本、稳定币 payout 端点的同期开放范围和运营表现。
+- 事实：美国首个商业生产部署、Inyo 的角色，以及亚太 dtcpay 试点均由 Visa 官方确认；美国生产与亚太试点的成熟度不同。
+- 推测：稳定币正在成为成熟跨境 payout 网络的企业资金管理选项，并开始从单一市场生产案例向区域扩展。
+- 待验证假设：亚太支持币种、国家、开放时间、试点转生产条件，以及各区域客户数、交易量和成本。
 
 #### Why It Matters to Sykka
 这是从试点到生产的明确阶段变化，说明竞争焦点包含后台流动性和跨境资金效率；评估时需区分预充值与收款人直接收到稳定币两种能力。
 
 #### Open Questions
 - [ ] 哪些客户和地区已进入生产，预充值与稳定币 payout 的规模和费率如何？｜验证方式：Visa、Inyo 和客户披露｜出现量化生产数据时复查。
+- [ ] dtcpay 试点支持哪些稳定币、国家和走廊，何时转入生产？｜验证方式：Visa、dtcpay、数字资产服务商公告与产品实测｜开放清单或生产进展披露时复查。
 
 #### Sources
 - S1｜[Visa Direct Launches Stablecoin-Powered Money Movement as Pilots Move to Production](https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-direct-moves-stablecoin-pilots-production.html)｜Visa 官方｜发布日期：2026-10-15｜查阅日期：2026-10-19｜支持：从试点到生产、Inyo 首个 enabler、USDC 预充值与范围限制｜限制：未披露客户数、交易量、费用或完整地区清单。
+- S2｜[Visa Direct Advances Stablecoin-Powered Money Movement in Asia Pacific](https://www.visa.com.sg/about-visa/newsroom/press-releases/visa-direct-advances-stablecoin-powered-money-movement-in-asia-pacific.html)｜Visa 官方｜发布日期：2026-11-18｜查阅日期：2026-11-20｜支持：亚太扩展计划、dtcpay 首个试点、稳定币预充值与法币 payout｜限制：仍为试点；未披露支持币种、国家、开放时间、费率或交易量。
 
 ### IND-031｜Visa 与 Mesh 合作将钱包余额接入 Visa 消费网络
 
@@ -1669,29 +1674,34 @@ Bitget Wallet 10 月 27 日上线 Virtual Account，由 Noah 提供账户服务�
 - Priority: P1
 - Status: Confirmed
 - First Seen: 2026-10-29
-- Last Updated: 2026-10-29
+- Last Updated: 2026-11-18
 - Monthly Review: 无（尚无已核验的月报引用）
-- 本轮判定：NEW
+- 本轮判定：UPDATE（新增 Nuvera 生产接入案例）
 
 #### What Happened
 Polygon Labs 10 月 29 日宣布 Open Money Stack 已支持 Solana。企业可组合使用法币入金、虚拟账户、嵌入式 Solana 钱包、稳定币与资产转换、Solana / TRON / EVM 跨链路由，以及向银行账户、银行卡或现金网点的法币出金。官方称美国入出金基础设施覆盖 48 个州的汇款牌照，但没有提供各产品和国家的完整生产清单。[S1]
 
+11 月 18 日，Polygon Labs 宣布 Nuvera 已在 OMS 上线。Nuvera 客户仍通过银行转账向其美元账户付款，款项到账后由底层流程转为稳定币继续跨境结算；Nuvera 团队通过 OMS dashboard 管理该流程。公告未披露走廊、交易量、费用或成功率。[S2]
+
 #### Timeline
 - 2026-10-29｜Polygon OMS 正式增加 Solana 支持并披露端到端模块。[S1]
+- 2026-11-18｜Nuvera 成为公开披露的 OMS 生产客户，接入银行入金后的稳定币跨境结算。[S2]
 
 #### Current Assessment
-- 事实：Solana 支持和各模块由 Polygon 官方确认，企业可整套或按模块接入。
-- 推测：稳定币支付基础设施正从单链组件转向统一编排层，减少应用分别集成账户、钱包、跨链和本地出金的复杂度。
-- 待验证假设：各出金方式和国家的实际生产覆盖、客户规模、端到端成功率、成本及第三方依赖。
+- 事实：Solana 支持、各模块及 Nuvera 生产接入由 Polygon 官方确认；Nuvera 证明银行入金后稳定币结算的工作流已出现公开客户案例。
+- 推测：稳定币支付基础设施正从单链组件转向统一编排层，并以不改变客户银行付款习惯的方式进入跨境支付后台。
+- 待验证假设：Nuvera 及其他客户的实际走廊、交易量、端到端成功率、成本、各出金方式和国家的生产覆盖及第三方依赖。
 
 #### Why It Matters to Sykka
 这与 Sykka 构建账户、链上资金和全球出金的技术选型直接相关。应比较统一编排的接入速度与供应商集中风险，不能把模块清单等同于所有市场均已开放。
 
 #### Open Questions
 - [ ] Solana 端到端链路在哪些国家和客户中已进入生产，费率和 SLA 如何？｜验证方式：产品文档、客户案例与实测｜出现生产客户或覆盖清单时复查。
+- [ ] Nuvera 通过 OMS 处理哪些走廊、稳定币和交易量，结算时效及失败处理如何？｜验证方式：Nuvera / Polygon 客户案例、产品文档与量化披露｜出现运营数据时复查。
 
 #### Sources
 - S1｜[Polygon Open Money Stack now supports Solana](https://polygon.technology/blog/polygon-oms-supports-solana)｜Polygon Labs 官方｜发布日期：2026-10-29｜查阅日期：2026-11-06｜支持：Solana 支持、入金、账户、钱包、跨链路由及出金模块｜限制：公司产品说明；未披露完整国家覆盖、客户交易量、费用或端到端运营数据。
+- S2｜[Nuvera is live on Polygon Open Money Stack for cross-border stablecoin settlement](https://polygon.technology/blog/nuvera-polygon-oms-stablecoin-settlement)｜Polygon Labs 官方，含 Nuvera 负责人表述｜发布日期：2026-11-18｜查阅日期：2026-11-20｜支持：Nuvera 已上线、银行转账入金后的稳定币结算工作流｜限制：未披露走廊、交易量、费用、稳定币或运营表现。
 
 ### IND-043｜SBI 与 SMBC 围绕 JPYSC 签署资本业务合作
 
@@ -2163,6 +2173,137 @@ Bottomline 11 月 10 日宣布，已通过 Global Payments Hub 和 Cash Manageme
 
 #### Sources
 - S1｜[Bottomline Brings USDC Stablecoin Payments into Enterprise Payment Workflows](https://www.bottomline.com/newsroom/press-releases/bottomline-brings-usdc-stablecoin-payments-enterprise-payment-workflows)｜Bottomline 官方｜发布 2026-11-10，查阅 2026-11-16｜支持首笔 live USDC 支付、公司内部转账及企业工作流接入；限制：未披露金额、链、外部客户、费用或交易规模。
+
+### IND-058｜Toss 在主 App 内推出自托管稳定币钱包
+
+- Priority: P1
+- Status: Developing
+- First Seen: 2026-11-17
+- Last Updated: 2026-11-16
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+韩国财经媒体 Edaily 11 月 16 日报道，Viva Republica 在 Toss 主 App 的资产入口推出 Toss Coin Wallet。报道称任何 Toss 用户均可创建自托管钱包，在 Ethereum 上持有和转账 ETH、USDT 与 USDC，并可从手机联系人选择收款人；Toss 不另收平台转账费，用户仍承担链上 Gas。[S1][S2]
+
+报道所称约 3,000 万人为 Toss 注册用户规模，不是钱包激活或使用人数。未取得 Toss 独立新闻稿或 App 实测，媒体对“已推出”和“本周推出”的描述存在差异，因此状态为 Developing。[S1][S2]
+
+#### Timeline
+- 2026-11-16｜Edaily 首发产品细节；The Block 基于该报道将状态描述为即将推出。[S1][S2]
+
+#### Current Assessment
+- 事实：韩国主流财经媒体披露了产品名称、入口、资产、网络、自托管和联系人转账设计；The Block 进行了交叉报道。
+- 推测：大型综合金融 App 正把稳定币钱包直接嵌入既有账户入口，以熟悉的联系人体验降低链上转账门槛。
+- 待验证假设：正式开放时间、实际覆盖用户、钱包激活量、密钥恢复机制、合规资格和后续商户支付能力尚未确认；不能把注册用户规模当作钱包采用量。
+
+#### Why It Matters to Sykka
+该产品将稳定币钱包放进高频金融 App，并用联系人替代手工地址选择，对 Sykka 的钱包入口、转账体验和账户恢复设计具有直接参考价值。
+
+#### Open Questions
+- [ ] Toss 官方何时确认全面开放，实际激活和使用规模如何？｜核验 Toss 新闻页、App、商店版本说明及后续经营披露｜官方发布或量化数据出现时复查。
+- [ ] 自托管密钥、恢复、误转与合规责任如何设计，商户支付是否上线？｜核验帮助中心、条款与产品实测｜条款或支付能力公开时复查。
+
+#### Sources
+- S1｜[“3,000 万用户金融 App” Toss 推出加密钱包](https://en.edaily.co.kr/news/eda202611165186/)｜Edaily｜发布 2026-11-16，查阅 2026-11-20｜支持：产品名称、资产、网络、入口、自托管和联系人转账｜限制：媒体独家报道；未取得 Toss 独立公告或实测，开放状态表述仍需核验。
+- S2｜[South Korean fintech giant Toss to launch in-app non-custodial crypto wallet](https://www.theblock.co/news/business/2026-11-16-toss-non-custodial-crypto-wallet-440847)｜The Block｜发布 2026-11-16，查阅 2026-11-20｜交叉支持产品范围；限制：主要基于 Edaily，状态描述为将推出，不构成独立产品实测。
+
+### IND-059｜Solflare 接入 MoneyGram Ramps 的全球 USDC 现金出金
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-20
+- Last Updated: 2026-11-16
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（11 月 19 日转载属于重复报道，但 11 月 16 日原始事件尚未入库）
+
+#### What Happened
+MoneyGram 11 月 16 日宣布，Solflare 已接入 MoneyGram Ramps。符合条件的用户可在 Solflare 选择 Withdraw，将 Solana 上的 USDC 提取为当地现金，并在 170 多个国家和地区的参与网点领取；推广期内现金出金手续费为 0，截止 2026-12-31。MoneyGram 同时披露 Ramps 交易量同比增长 113%，但未给出绝对交易量和统计方法。[S1]
+
+#### Timeline
+- 2026-11-16｜MoneyGram 官方新闻稿确认 Solflare 集成、现金出金范围及推广费率。[S1]
+- 2026-11-19｜媒体再次报道同一事件；按原始事件去重，不另建 ID。
+
+#### Current Assessment
+- 事实：Solflare 集成、USDC 现金出金流程、170 多个国家和地区的宣称及限时 0 手续费由 MoneyGram 官方确认。
+- 推测：稳定币钱包的竞争正在向大规模实体现金网点延伸，现金出金可以成为银行账户之外的分发出口。
+- 待验证假设：170 多个国家和地区不等于每个网点均可用；资格、汇率、现金库存、限额、KYC、失败退款、推广后费用和绝对交易规模仍待确认。
+
+#### Why It Matters to Sykka
+这与 Sykka 的全球出金和分发定位直接相关。评估时应把数字钱包到现金的覆盖、总成本、成功率和用户资格，与银行卡及银行账户出金并列比较。
+
+#### Open Questions
+- [ ] 实际开放国家、参与网点、限额、KYC 和推广后费率是什么？｜核验 MoneyGram / Solflare 资格页、条款和产品实测｜完整清单或费率更新时复查。
+- [ ] Ramps 113% 同比增长对应的绝对交易量、用户数和成功率如何？｜核验 MoneyGram 经营披露和后续量化数据｜披露运营数据时复查。
+
+#### Sources
+- S1｜[Solflare and MoneyGram Ramps Offer Crypto-to-Cash in 170+ Countries and Territories](https://www.prnewswire.com/news-releases/solflare-and-moneygram-ramps-offer-crypto-to-cash-in-170-countries-and-territories-302940133.html)｜MoneyGram 公司新闻稿 / PR Newswire｜发布 2026-11-16，查阅 2026-11-20｜支持：Solflare 集成、USDC 现金出金、覆盖宣称、推广费率和同比增长｜限制：公司自报；未披露国家清单、绝对交易量、汇率、限额或成功率。
+
+### IND-060｜Pine Labs 推出 Staq 稳定币卡编排平台
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-20
+- Last Updated: 2026-11-19
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+Pine Labs 11 月 19 日宣布 Staq Web3 Orchestrator，面向金融科技、钱包、新银行、企业和数字资产公司，把发卡、钱包、托管、合规、流动性及货币兑换整合到统一技术与项目编排层。已披露的稳定币关联卡项目由 Reap 担任发卡方及 BIN Sponsor，接入 Visa 网络，支持虚拟和实体预付卡、线上线下支付、Tap-to-Pay 和卡片控制。[S1][S2]
+
+Pine Labs 称自建同类能力通常需 12–18 个月并连接五至六家服务商；该数字属于公司估计，不视为独立 benchmark。公告没有披露实际客户数、市场清单、费率或交易量。[S1]
+
+#### Timeline
+- 2026-11-19｜Pine Labs 发布 Staq，并披露 Reap / Visa 项目结构和核心模块。[S1][S2]
+
+#### Current Assessment
+- 事实：产品推出、模块范围及 Reap 的发卡和 BIN Sponsor 角色由 Pine Labs 公司新闻稿确认；Pine Labs 官方活动页同时展示 Staq 和稳定币关联卡。[S1][S2]
+- 推测：稳定币卡基础设施竞争正从单一发卡或钱包组件转向多供应商统一编排，以降低项目集成和运营复杂度。
+- 待验证假设：首批客户、实际开放市场、合作方责任、上线周期、费率、SLA 和交易规模未披露；不能把平台发布等同于全球全面商用。
+
+#### Why It Matters to Sykka
+Staq 与 Sykka 的稳定币卡和供应商整合直接相关。应比较一体化编排带来的上线速度与供应商集中、责任边界和长期成本，而不只比较功能清单。
+
+#### Open Questions
+- [ ] 首批客户、国家、BIN、发卡主体和实际开放能力是什么？｜核验 Pine Labs、Reap、Visa 客户公告及申请流程｜首批项目公开时复查。
+- [ ] 编排平台的费率、SLA、数据责任和供应商替换成本如何？｜核验合同、API 文档和客户案例｜正式商业条款公开时复查。
+
+#### Sources
+- S1｜[Pine Labs bridges stablecoins and everyday card payments with Staq Web3 Orchestrator](https://www.theasianbanker.com/press-releases/pine-labs-bridges-stablecoins-and-everyday-card-payments-with-staq-web3-orchestrator)｜Pine Labs 公司新闻稿 / The Asian Banker｜发布 2026-11-19，查阅 2026-11-20｜支持：产品推出、模块、Reap / Visa 项目结构、卡能力及公司估计｜限制：公司自报；未披露客户、市场、费率或交易量。
+- S2｜[Pine Labs at Singapore FinTech Festival｜Demo Zone 1](https://marketing.pinelabs.com/sff/demo-zone-1)｜Pine Labs 官方活动页｜查阅 2026-11-20｜支持：Pine Labs 当前展示 Staq 与稳定币关联卡｜限制：页面未标发布日期，未给商业运营数据。
+
+### IND-061｜Jeeves 披露稳定币结算年化规模超过 20 亿美元并新增融资
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-20
+- Last Updated: 2026-11-18
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+Jeeves 11 月 18 日宣布获得 Neuberger Berman Specialty Finance 的新增融资支持，使融资容量达到 3 亿美元。公司称其企业卡、支出管理和支付平台覆盖 35 个国家，年化平台交易量超过 50 亿美元；稳定币结算活动在九个月内从零增长至年化超过 20 亿美元，总平台交易量同比增长 3.4 倍。[S1]
+
+3 亿美元是融资容量，不是本轮新增股权融资额；本次融资独立于 9 月公布的 1.1 亿美元股权轮。所有经营数字均为公司自报的年化口径，不代表过去 12 个月实际交易额，也未取得独立审计。[S1][S2]
+
+#### Timeline
+- 2026-09-29｜Jeeves 完成 1.1 亿美元股权融资并披露稳定币交易年化 15 亿美元；仅作背景。[S2]
+- 2026-11-18｜新增 Neuberger Berman 融资支持；融资容量达 3 亿美元，稳定币结算年化口径更新为超过 20 亿美元。[S1]
+
+#### Current Assessment
+- 事实：融资结构、覆盖国家和经营口径由 Jeeves 公司新闻稿披露，并包含 Neuberger Berman 负责人具名表述；Confirmed 仅适用于这些公司披露存在。
+- 推测：企业卡、资金管理和跨境支付正在以稳定币作为底层结算基础设施，并出现超过十亿美元年化规模的公司样本。
+- 待验证假设：稳定币交易笔数、实际 12 个月金额、客户构成、走廊、收入、利润率、成本和审计口径未披露；年化增长不能直接证明长期留存或盈利。
+
+#### Why It Matters to Sykka
+相比单纯合作或试点，Jeeves 提供了企业稳定币支付规模化的经营口径。Sykka 可据此观察稳定币底层结算如何与企业卡、资金管理和多市场账户结合，同时保持对年化与自报数据的边界。
+
+#### Open Questions
+- [ ] 年化 20 亿美元对应的实际期间、交易笔数、客户和走廊结构是什么？｜核验审计财务、投资者材料及后续经营披露｜量化明细出现时复查。
+- [ ] 新融资额度的工具、期限、成本、实际已提款金额和用途是什么？｜核验融资文件及公司披露｜条款公开时复查。
+
+#### Sources
+- S1｜[Jeeves Announces $300M in Financing, Adding Neuberger Berman To Fuel Rapid Global Expansion](https://www.prnewswire.com/news-releases/jeeves-announces-300m-in-financing-adding-neuberger-berman-to-fuel-rapid-global-expansion-302944042.html)｜Jeeves 公司新闻稿 / PR Newswire｜发布 2026-11-18，查阅 2026-11-20｜支持：融资容量、Neuberger Berman、平台及稳定币年化规模、覆盖国家和增长口径｜限制：公司自报；未披露新增承诺金额、工具条款或独立审计数据。
+- S2｜[Jeeves Raises $110 Million Equity Round to Scale Its Stablecoin-Native Banking Platform](https://www.prnewswire.com/news-releases/jeeves-raises-110-million-equity-round-to-scale-its-stablecoin-native-banking-platform-for-global-enterprises-across-35-countries-302892811.html)｜Jeeves 公司新闻稿 / PR Newswire｜发布 2026-09-29，查阅 2026-11-20｜仅支持 9 月股权轮和当时年化口径背景；不支持本轮新增融资规模。
 
 ### Active Signal 复制模板
 
