@@ -5,6 +5,7 @@ Competitive Intelligence：Daily Intelligence → Weekly Maintenance → Event T
 V2：Tracker 是证据 / 长期记忆层；[月报](monthly/README.md)是阶段性判断层。Tracker 只保留当前判断、观察重点和事件证据，不追加日报全文或周维护日志。已有首轮扫描记录作为初始化证据保留。
 
 - 创建：2026-09-07；最近维护：2026-11-20（补充维护 2026-11-17 至 2026-11-20 的可访问日报，事件窗口为 2026-11-16 至 2026-11-19：新增 IND-058 至 IND-061；更新 IND-028、IND-042；无关闭；复核既有 Active Signals）。
+- 本轮维护：2026-11-30（日报 2026-11-21 至 2026-11-30，事件检查窗口 2026-11-20 至 2026-11-29；新增 IND-062、IND-063；更新 IND-012；无关闭）。
 - 时间口径：Asia/Shanghai；日期 YYYY-MM-DD，来源时间保留原时区。
 - 节奏：每日发现与去重，每周五沉淀过去 7 天日报及全部 Active Signals。
 - 入库：P0 和值得持续跟踪的 P1；P2 默认过滤。
@@ -620,18 +621,23 @@ MoonPay 9 月 29 日正式发布 MoonPay Korea，并宣布与 KakaoBank、Woori 
 - Priority: P0
 - Status: Confirmed
 - First Seen: 2026-09-30
-- Last Updated: 2026-09-30
+- Last Updated: 2026-11-20
 - Monthly Review: 无（尚无已核验的月报引用）
-- 本轮判定：NEW
+- 本轮判定：UPDATE
 
 #### What Happened
 Open Standard 9 月 30 日宣布 OUSD 正式上线，由 Bridge 发行，原生支持 Base、Ethereum、Solana 与 Tempo；企业可通过 Mastercard/BVNK、Stripe、Visa 及 10 月 1 日开放的 Coinbase 接入，四条路径均支持 1:1 美元免费 mint/burn。[S1]
 
+2026-11-20，受瑞士 FINMA 监管的 AMINA Bank 宣布已向专业及机构客户开放 OUSD 托管与出入金服务。[S2]
+
 #### Timeline
 - 2026-09-30｜OUSD 上线并公布链、发行方、接入路径与 200+ 合作伙伴口径。[S1]
 
+- 2026-11-20｜AMINA Bank 宣布机构托管与出入金已开放，补充 OUSD 的银行接入渠道。[S2]
+
 #### Current Assessment
 - 事实：OUSD 及四条接入路径已由官方确认；200+ 指合作伙伴，不等于活跃采用者。
+- 事实补充：AMINA 已确认服务开放及适用客群；银行端费用、支持网络和实际使用量待披露。[S2]
 - 推测：稳定币竞争进一步转向由发行、支付网络、商户和交易入口共同组成的分发网络。
 - 待验证假设：真实流通量、支付量、活跃企业数及各入口贡献。
 
@@ -641,8 +647,11 @@ Sykka 需区分稳定币资产选择与入口、场景、合作网络的分发�
 #### Open Questions
 - [ ] 四条路径的活跃客户、交易量和场景构成如何？｜验证方式：储备证明、链上数据及合作方披露｜月结复查。
 
+- [ ] AMINA 支持哪些网络、费用和客户地区？实际托管余额与出入金量如何？｜核验银行产品条款及经营披露｜条款或数据公开时复查。
+
 #### Sources
 - S1｜[OUSD is live](https://joinopenstandard.com/blog/ousd-is-live/)｜Open Standard 官方｜发布日期：2026-09-30｜查阅日期：2026-10-08｜支持：上线、发行、链、接入路径及伙伴口径｜限制：未披露采用和交易数据。
+- S2｜[AMINA Bank 机构接入 OUSD 公告](https://aminagroup.com/press/amina-bank-becomes-first-european-bank-to-offer-institutional-access-to-open-usd/)｜AMINA Bank 官方｜发布 2026-11-20，查阅 2026-11-30｜支持：托管与出入金开放、适用客群｜限制：未披露银行端费用及使用量。
 
 ### IND-013｜Lloyds 与 Visa 完成 75 万美元 USDC 跨境结算试点
 
@@ -2304,6 +2313,63 @@ Jeeves 11 月 18 日宣布获得 Neuberger Berman Specialty Finance 的新增融
 #### Sources
 - S1｜[Jeeves Announces $300M in Financing, Adding Neuberger Berman To Fuel Rapid Global Expansion](https://www.prnewswire.com/news-releases/jeeves-announces-300m-in-financing-adding-neuberger-berman-to-fuel-rapid-global-expansion-302944042.html)｜Jeeves 公司新闻稿 / PR Newswire｜发布 2026-11-18，查阅 2026-11-20｜支持：融资容量、Neuberger Berman、平台及稳定币年化规模、覆盖国家和增长口径｜限制：公司自报；未披露新增承诺金额、工具条款或独立审计数据。
 - S2｜[Jeeves Raises $110 Million Equity Round to Scale Its Stablecoin-Native Banking Platform](https://www.prnewswire.com/news-releases/jeeves-raises-110-million-equity-round-to-scale-its-stablecoin-native-banking-platform-for-global-enterprises-across-35-countries-302892811.html)｜Jeeves 公司新闻稿 / PR Newswire｜发布 2026-09-29，查阅 2026-11-20｜仅支持 9 月股权轮和当时年化口径背景；不支持本轮新增融资规模。
+
+### IND-062｜StraitsX 与 OCBC 试点稳定币跨境支付直达企业银行账户
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-24
+- Last Updated: 2026-11-23
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+StraitsX 与 OCBC 公布跨境 B2B 支付试点。StraitsX 通过专用钱包地址识别稳定币来款，并处理链上合规、对账及结算；OCBC 提供法币出金，参与企业可通过现有 OCBC 账户收款。首家参与客户为 NTT DOCOMO ASIA。[S1]
+
+#### Timeline
+- 2026-11-23｜公告确认试点架构、初期仅覆盖选定支付流及首家客户。[S1]
+
+#### Current Assessment
+- 事实：双方已公告试点及首家客户。公告未披露实际交易量、走廊、费率或全面商用时间。
+- 推测：企业可沿用现有银行账户，稳定币收款和对账由合作方在后台处理。
+
+#### Why It Matters to Sykka
+提供可比的法币出金合作模式，可关注链上识别、合规和银行入账各环节的职责及成本。
+
+#### Open Questions
+- [ ] 首笔真实交易、支持走廊、入账时效及费用如何？｜核验 StraitsX、OCBC 和参与客户披露｜公布试点结果或扩大范围时复查。
+
+#### Sources
+- S1｜[StraitsX 与 OCBC 跨境支付试点公告](https://www.straitsx.com/blog-post/straitsx-and-ocbc-pilot-cross-border-stablecoin-payments-into-business-bank-accounts)｜StraitsX 官方，含 OCBC 具名说明｜发布 2026-11-23，查阅 2026-11-30｜支持：试点、分工、首家客户｜限制：未披露商业和交易指标。
+
+### IND-063｜Tether 战略投资 Lemon 并提供联合产品开发激励
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-11-26
+- Last Updated: 2026-11-25
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（纳入 2026-11-27 日报补充证据）
+
+#### What Happened
+Tether 宣布投资阿根廷金融科技公司 Lemon，支持其开发数字资产金融产品、扩大 USDT 与 XAUT 在拉美的使用。Lemon CEO 在 Forbes Argentina 原始采访中披露，1,450 万美元合作方案由 500 万美元股权投资及 950 万美元联合产品激励构成。[S1][S2]
+
+#### Timeline
+- 2026-11-25｜Tether 公告投资；Lemon CEO 同日公开披露资金构成。金额由 2026-11-27 日报补充发现，原始采访已核验。[S1][S2]
+
+#### Current Assessment
+- 事实：投资由 Tether 公告确认，资金构成来自 Lemon CEO 的具名披露。估值、持股比例、激励拨付及履约条件未公开。
+- 推测：联合产品激励可能帮助 Tether 扩大数字美元在拉美消费者钱包中的使用；实际产品增量及使用规模待验证。
+
+#### Why It Matters to Sykka
+可跟踪稳定币发行方如何与地区钱包合作，以及产品激励是否影响当地钱包支付、余额和跨境收款。
+
+#### Open Questions
+- [ ] 激励资金的拨付条件、合作期限和首批上线产品是什么？｜核验双方公告、产品更新及可公开的合作条款｜首批产品上线或条款公开时复查。
+
+#### Sources
+- S1｜[Tether 投资 Lemon 官方公告](https://tether.io/news/tether-invests-in-argentine-fintech-company-lemon-to-expand-digital-asset-use-cases-across-latin-america/)｜Tether 官方｜发布 2026-11-25，查阅 2026-11-30｜支持：投资及目标｜限制：未披露金额及条款。
+- S2｜[Forbes Argentina 对 Lemon CEO 的原始采访](https://www.forbesargentina.com/negocios/tether-invierte-us-145-millones-lemon-ya-prueba-creditos-argentina-n103298)｜Forbes Argentina｜发布 2026-11-25，查阅 2026-11-30｜支持：股权和产品激励构成｜限制：交易协议未公开。
 
 ### Active Signal 复制模板
 
