@@ -6,6 +6,7 @@ V2：Tracker 是证据 / 长期记忆层；[月报](monthly/README.md)是阶段�
 
 - 创建：2026-09-07；最近维护：2026-11-20（补充维护 2026-11-17 至 2026-11-20 的可访问日报，事件窗口为 2026-11-16 至 2026-11-19：新增 IND-058 至 IND-061；更新 IND-028、IND-042；无关闭；复核既有 Active Signals）。
 - 本轮维护：2026-11-30（日报 2026-11-21 至 2026-11-30，事件检查窗口 2026-11-20 至 2026-11-29；新增 IND-062、IND-063；更新 IND-012；无关闭）。
+- 最近维护：2026-12-04（日报 2026-12-01 至 2026-12-04，截至 14:00 Asia/Shanghai；日报检查窗口 2026-11-30 至 2026-12-03；新增 IND-064 至 IND-068，更新 IND-042，无关闭）。
 - 时间口径：Asia/Shanghai；日期 YYYY-MM-DD，来源时间保留原时区。
 - 节奏：每日发现与去重，每周五沉淀过去 7 天日报及全部 Active Signals。
 - 入库：P0 和值得持续跟踪的 P1；P2 默认过滤。
@@ -1683,21 +1684,25 @@ Bitget Wallet 10 月 27 日上线 Virtual Account，由 Noah 提供账户服务�
 - Priority: P1
 - Status: Confirmed
 - First Seen: 2026-10-29
-- Last Updated: 2026-11-18
+- Last Updated: 2026-12-03
 - Monthly Review: 无（尚无已核验的月报引用）
-- 本轮判定：UPDATE（新增 Nuvera 生产接入案例）
+- 本轮判定：UPDATE（新增 Base 网络支持）
 
 #### What Happened
 Polygon Labs 10 月 29 日宣布 Open Money Stack 已支持 Solana。企业可组合使用法币入金、虚拟账户、嵌入式 Solana 钱包、稳定币与资产转换、Solana / TRON / EVM 跨链路由，以及向银行账户、银行卡或现金网点的法币出金。官方称美国入出金基础设施覆盖 48 个州的汇款牌照，但没有提供各产品和国家的完整生产清单。[S1]
 
 11 月 18 日，Polygon Labs 宣布 Nuvera 已在 OMS 上线。Nuvera 客户仍通过银行转账向其美元账户付款，款项到账后由底层流程转为稳定币继续跨境结算；Nuvera 团队通过 OMS dashboard 管理该流程。公告未披露走廊、交易量、费用或成功率。[S2]
 
+12 月 3 日，Polygon Labs 宣布 OMS 已支持 Base。企业可通过同一集成组合使用法币入出金、Base 钱包、跨网络资金路由及 Base 上的 USDC 支付与结算。[S3]
+
 #### Timeline
 - 2026-10-29｜Polygon OMS 正式增加 Solana 支持并披露端到端模块。[S1]
 - 2026-11-18｜Nuvera 成为公开披露的 OMS 生产客户，接入银行入金后的稳定币跨境结算。[S2]
+- 2026-12-03｜Polygon OMS 新增 Base，披露相应的入出金、钱包、跨网络路由与 USDC 结算模块。[S3]
 
 #### Current Assessment
 - 事实：Solana 支持、各模块及 Nuvera 生产接入由 Polygon 官方确认；Nuvera 证明银行入金后稳定币结算的工作流已出现公开客户案例。
+- 事实：Polygon 官方确认 Base 扩展，公告未披露 Base 业务的实际交易量、完整服务地区或报价。[S3]
 - 推测：稳定币支付基础设施正从单链组件转向统一编排层，并以不改变客户银行付款习惯的方式进入跨境支付后台。
 - 待验证假设：Nuvera 及其他客户的实际走廊、交易量、端到端成功率、成本、各出金方式和国家的生产覆盖及第三方依赖。
 
@@ -1707,10 +1712,12 @@ Polygon Labs 10 月 29 日宣布 Open Money Stack 已支持 Solana。企业可�
 #### Open Questions
 - [ ] Solana 端到端链路在哪些国家和客户中已进入生产，费率和 SLA 如何？｜验证方式：产品文档、客户案例与实测｜出现生产客户或覆盖清单时复查。
 - [ ] Nuvera 通过 OMS 处理哪些走廊、稳定币和交易量，结算时效及失败处理如何？｜验证方式：Nuvera / Polygon 客户案例、产品文档与量化披露｜出现运营数据时复查。
+- [ ] Base 相关入出金服务开放地区、路由费用和生产处理规模如何？｜验证方式：产品文档、报价和客户案例｜开放清单或运营数据发布时复查。
 
 #### Sources
 - S1｜[Polygon Open Money Stack now supports Solana](https://polygon.technology/blog/polygon-oms-supports-solana)｜Polygon Labs 官方｜发布日期：2026-10-29｜查阅日期：2026-11-06｜支持：Solana 支持、入金、账户、钱包、跨链路由及出金模块｜限制：公司产品说明；未披露完整国家覆盖、客户交易量、费用或端到端运营数据。
 - S2｜[Nuvera is live on Polygon Open Money Stack for cross-border stablecoin settlement](https://polygon.technology/blog/nuvera-polygon-oms-stablecoin-settlement)｜Polygon Labs 官方，含 Nuvera 负责人表述｜发布日期：2026-11-18｜查阅日期：2026-11-20｜支持：Nuvera 已上线、银行转账入金后的稳定币结算工作流｜限制：未披露走廊、交易量、费用、稳定币或运营表现。
+- S3｜[Polygon Open Money Stack now supports Base](https://polygon.technology/blog/polygon-oms-supports-base)｜Polygon Labs 官方｜发布日期：2026-12-03｜查阅日期：2026-12-04｜支持：Base 与公开模块｜限制：未披露完整地区、费率或处理规模。
 
 ### IND-043｜SBI 与 SMBC 围绕 JPYSC 签署资本业务合作
 
@@ -2370,6 +2377,150 @@ Tether 宣布投资阿根廷金融科技公司 Lemon，支持其开发数字资�
 #### Sources
 - S1｜[Tether 投资 Lemon 官方公告](https://tether.io/news/tether-invests-in-argentine-fintech-company-lemon-to-expand-digital-asset-use-cases-across-latin-america/)｜Tether 官方｜发布 2026-11-25，查阅 2026-11-30｜支持：投资及目标｜限制：未披露金额及条款。
 - S2｜[Forbes Argentina 对 Lemon CEO 的原始采访](https://www.forbesargentina.com/negocios/tether-invierte-us-145-millones-lemon-ya-prueba-creditos-argentina-n103298)｜Forbes Argentina｜发布 2026-11-25，查阅 2026-11-30｜支持：股权和产品激励构成｜限制：交易协议未公开。
+
+### IND-064｜印度 ED 披露涉及 Aspora 和 Dodo Payments 的跨境支付调查
+
+- Priority: P1
+- Status: Developing
+- First Seen: 2026-12-01
+- Last Updated: 2026-11-30
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+印度执法局（ED）披露，其班加罗尔办公室于 11 月 26–27 日依据 FEMA 第 37 条搜查四处地点。ED 指称 Aspora 借助 USDT、USDC 等向印度汇款，估计涉及约 400 亿印度卢比，并披露对 Dodo Payments 跨境收款授权的调查。Aspora 在媒体刊载的声明中表示，调查仍在进行，尚无主管机关认定其违反 FEMA。[S1][S2]
+
+#### Timeline
+- 2026-11-26 至 2026-11-27｜ED 开展搜查。[S1]
+- 2026-11-30｜ED 披露调查和估算金额，Aspora 公开回应。[S1][S2]
+
+#### Current Assessment
+- 事实：官方确认搜查及调查。金额和关于授权的陈述来自执法机关，案件尚在调查阶段。[S1][S2]
+- 推测：该案增加了对印度稳定币跨境汇款与本地收付渠道授权的关注。
+
+#### Why It Matters to Sykka
+评估印度出入金及汇款合作时，需核实渠道在资金跨境各环节的授权范围。
+
+#### Open Questions
+- [ ] ED 是否发布进一步处理决定，RBI 是否澄清相关授权口径？｜验证方式：ED、RBI 公告及当事方声明｜正式进展时复查。
+
+#### Sources
+- S1｜[ED 新闻稿](https://www.enforcementdirectorate.gov.in/media/press-release-documents/bc358125-9559-4c50-a8b3-b849aa59b1a5_Draft%20Press%20release_1.pdf)｜印度执法局｜发布日期：2026-11-30｜支持：搜查、调查对象及金额估算｜限制：调查阶段的执法机关表述。｜查阅日期：2026-12-04
+- S2｜[Aspora 回应](https://www.cryptotimes.io/2026/11/30/indias-ed-searches-aspora-dodo-payments-in-4000-inr-crore-stablecoin-probe/)｜The Crypto Times 刊载公司声明｜发布日期：2026-11-30｜支持：Aspora 对调查状态的回应。｜查阅日期：2026-12-04
+
+### IND-065｜牙买加央行行长披露拟将美元稳定币出金接入 JAM-DEX
+
+- Priority: P1
+- Status: Developing
+- First Seen: 2026-12-02
+- Last Updated: 2026-12-01
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+Reuters 报道，牙买加央行行长 Brian Langrin 表示，牙买加正准备立法，拟要求美元挂钩稳定币持有人在当地使用或提现时先转换为 JAM-DEX。[S1]
+
+#### Timeline
+- 2026-12-01｜Reuters 报道央行行长对拟议兑换路径的公开表述。[S1]
+
+#### Current Assessment
+- 事实：央行行长确认立法准备方向。正式条文、适用主体及生效日期待公开。[S1]
+- 推测：部分市场可能针对持有、消费及提现设置不同的合规路径。
+
+#### Why It Matters to Sykka
+市场评估需分别判断银行卡消费、稳定币持有与本地出金的适用要求。
+
+#### Open Questions
+- [ ] 草案如何定义适用主体、支付场景和境外银行卡？｜验证方式：央行、议会及正式法案｜草案公布时复查。
+
+#### Sources
+- S1｜[Reuters 对牙买加稳定币出金提案的报道](https://www.investing.com/news/stock-market-news/jamaica-is-preparing-new-stablecoin-offramp-law-5059447)｜Reuters，经 Investing.com 刊载｜发布日期：2026-12-01｜支持：央行行长表述｜限制：未公开拟议条文。｜查阅日期：2026-12-04
+
+### IND-066｜Visa 与 NBX 拟推出支持法币及稳定币余额的 Flex Card
+
+- Priority: P1
+- Status: Developing
+- First Seen: 2026-12-03
+- Last Updated: 2026-12-01
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW（本轮日报首见，补录此前官宣）
+
+#### What Happened
+Visa、NBX、Tieto 和 IDT Finance 联合宣布计划于 2027 年推出 Flex Card，由用户为同一张卡设置合资格余额的付款偏好。首批拟提供借记功能，覆盖挪威、瑞典、丹麦、芬兰和德国，随后计划扩至波兰。IDT Finance 后续披露通过其马耳他受监管实体 justcards (Europe) Limited 提供发卡能力。[S1][S2]
+
+#### Timeline
+- 2026-11-26｜Visa 发布联合公告，披露产品功能与拟上线市场。[S1]
+- 2026-12-01｜IDT Finance 披露项目所用的受监管发卡实体。[S2]
+
+#### Current Assessment
+- 事实：合作方确认产品计划、预期市场及发卡实体，实际发行仍待上线验证。[S1][S2]
+- 推测：同一卡凭证连接多种余额，为按消费币种选取资金来源提供了可比较的设计。
+
+#### Why It Matters to Sykka
+可用于比较多币种账户与卡消费的扣款顺序、FX 费用和适用条件。
+
+#### Open Questions
+- [ ] 产品何时实际发行，支持哪些稳定币及扣款优先级和费率？｜验证方式：NBX 产品公告、发卡条款和实测｜开放申请时复查。
+
+#### Sources
+- S1｜[Visa 联合公告](https://www.visa.co.uk/about-visa/newsroom/press-releases.3484051.html)｜Visa 官方｜发布日期：2026-11-26｜支持：功能、预期上线时间和地区｜限制：产品计划。｜查阅日期：2026-12-04
+- S2｜[IDT Finance 发卡说明](https://www.idtfinance.com/news/idt-finance-stablecoin-linked-payments)｜IDT Finance 官方｜发布日期：2026-12-01｜支持：发卡实体和项目角色｜限制：未披露发行条款。｜查阅日期：2026-12-04
+
+### IND-067｜Thunes 签署收购 Januar 的协议
+
+- Priority: P1
+- Status: Developing
+- First Seen: 2026-12-04
+- Last Updated: 2026-12-03
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+Thunes 宣布签署收购 Januar ApS 的协议，交易待监管批准。Thunes 披露 Januar 拥有丹麦 MiCA 和支付机构授权，可在欧洲经济区 30 国开展相关业务，并直接参与 SEPA。Thunes 计划交割后将托管、兑换和稳定币跨境出金等能力纳入网络。关联独立合作 IND-032。[S1]
+
+#### Timeline
+- 2026-12-03｜Thunes 公告已签约，披露 Januar 能力和交割后的整合计划。[S1]
+
+#### Current Assessment
+- 事实：签约由收购方确认，交割及能力整合仍待完成。[S1]
+- 推测：收购有望把欧洲本地支付和数字资产处理能力整合进 Thunes 的网络。
+
+#### Why It Matters to Sykka
+可跟踪欧洲企业账户、稳定币兑换与法币出金能否通过同一渠道接入。
+
+#### Open Questions
+- [ ] 何时批准和交割，首批面向客户开放的走廊和报价是什么？｜验证方式：监管披露、双方公告和产品文档｜获批、交割或产品发布时复查。
+
+#### Sources
+- S1｜[Thunes 收购公告](https://www.thunes.com/news/thunes-to-acquire-januar-in-landmark-move-to-redefine-global-payments-interoperability-across-digital-asset-and-fiat-infrastructure/)｜Thunes 官方｜发布日期：2026-12-03｜支持：签约、资质和拟整合能力｜限制：待监管批准，条款和实际上线范围待披露。｜查阅日期：2026-12-04
+
+### IND-068｜Triple-A 与 OpenPayd 连接稳定币跨境结算和英欧本币支付网络
+
+- Priority: P1
+- Status: Confirmed
+- First Seen: 2026-12-04
+- Last Updated: 2026-12-03
+- Monthly Review: 无（尚无已核验的月报引用）
+- 本轮判定：NEW
+
+#### What Happened
+OpenPayd 宣布与 Triple-A 建立商业合作。Triple-A 可为企业客户代收本币，以稳定币跨境转移价值，并向收款人支付 GBP 或 EUR。OpenPayd 通过统一 API 提供 Faster Payments、SEPA、SEPA Instant 及 FX 能力。[S1]
+
+#### Timeline
+- 2026-12-03｜OpenPayd 公告合作及英欧本币收付链路。[S1]
+
+#### Current Assessment
+- 事实：公告确认商业合作、收付币种及支付网络。客户准入、费率和运营表现待验证。[S1]
+- 推测：稳定币可作为英欧本币收付的后台结算环节，用户可以本币收款。
+
+#### Why It Matters to Sykka
+可作为英国和欧洲法币出金渠道比较对象，重点核验 FX、到账时效和预充值要求。
+
+#### Open Questions
+- [ ] 哪些企业和走廊已开放，费率、限额、到账 SLA 和资金预充值要求如何？｜验证方式：合作方产品文档、报价及实测｜客户开放或条款披露时复查。
+
+#### Sources
+- S1｜[OpenPayd 合作公告](https://www.openpayd.com/announcements/triple-a-and-openpayd-collaborate-to-connect-stablecoin-payments-with-local-currency-rails-across-the-uk-and-europe/)｜OpenPayd 官方｜发布日期：2026-12-03｜支持：合作、资金链路和支付网络｜限制：未公布完整运营数据或商业条款。｜查阅日期：2026-12-04
 
 ### Active Signal 复制模板
 
