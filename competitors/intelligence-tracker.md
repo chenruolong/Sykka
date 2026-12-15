@@ -1,5 +1,9 @@
 # Sykka Competitive Intelligence Tracker
 
+## V3 双库维护规则（2026-12-15）
+以下规则优先于下文旧日报/周维护节奏；历史事件、ID、证据、判断及状态规则全部保留。行业认知日报每日北京时间10:00以连续专题研究为主，重大竞争动态为辅，不强制每日扫描核心竞品或 Watchlist；周五17:00行业认知周维护读取可访问研究输出，核验 P0/P1 事件候选及必要的 Active Signals/Watchlist，按原规则增量更新本 Tracker；研究结论、专题总结和问题池仅维护在 [Notion 行业认知库](https://app.notion.com/p/437708a9ba83817c8034ec4cb69c9ffc)，不复制到 GitHub。月报初稿以认知变化为主，用户 review 后才更新 Current Competitive View、Monthly Watchlist 及月报引用（允许 Notion 最终月报链接）；重大 P0 证据足以改变整体判断时可按原规则周中更新。未获证据不关闭事件、不刷新事件日期或判断日期；无实质变化不强制提交。缺失输入报告覆盖，不虚构。此结构调整不代表事件复核，不刷新最近维护日期或 Last Reviewed。
+
+
 Competitive Intelligence：Daily Intelligence → Weekly Maintenance → Event Tracker → Monthly Review → Current Competitive View / Monthly Watchlist。维护对象是事件及证据，不是新闻篇数。
 
 V2：Tracker 是证据 / 长期记忆层；[月报](monthly/README.md)是阶段性判断层。Tracker 只保留当前判断、观察重点和事件证据，不追加日报全文或周维护日志。已有首轮扫描记录作为初始化证据保留。
