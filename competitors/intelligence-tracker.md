@@ -11,6 +11,7 @@ V2：Tracker 是证据 / 长期记忆层；[月报](monthly/README.md)是阶段�
 - 创建：2026-09-07；最近维护：2026-11-20（补充维护 2026-11-17 至 2026-11-20 的可访问日报，事件窗口为 2026-11-16 至 2026-11-19：新增 IND-058 至 IND-061；更新 IND-028、IND-042；无关闭；复核既有 Active Signals）。
 - 本轮维护：2026-11-30（日报 2026-11-21 至 2026-11-30，事件检查窗口 2026-11-20 至 2026-11-29；新增 IND-062、IND-063；更新 IND-012；无关闭）。
 - 最近维护：2026-12-04（日报 2026-12-01 至 2026-12-04，截至 14:00 Asia/Shanghai；日报检查窗口 2026-11-30 至 2026-12-03；新增 IND-064 至 IND-068，更新 IND-042，无关闭）。
+- 最近维护：2026-12-18（12-12 至 12-18 可访问日报摘要及原始来源核验；更新 IND-030，无新增或关闭；覆盖不完整）。
 - 时间口径：Asia/Shanghai；日期 YYYY-MM-DD，来源时间保留原时区。
 - 节奏：每日发现与去重，每周五沉淀过去 7 天日报及全部 Active Signals。
 - 入库：P0 和值得持续跟踪的 P1；P2 默认过滤。
@@ -1293,19 +1294,21 @@ Coinbase 与 Marqeta 10 月 16 日宣布扩大合作，为 Marqeta 企业客户�
 ### IND-030｜Circle 宣布向约 40 个新兴和发展中市场扩张计划
 
 - Priority: P1
-- Status: Watching
+- Status: Developing
 - First Seen: 2026-10-16
-- Last Updated: 2026-10-16
+- Last Updated: 2026-12-18
 - Monthly Review: 无（尚无已核验的月报引用）
-- 本轮判定：NEW
+- 本轮判定：UPDATE（2026-12-18；巴西具体监管及本地运营进展，原 NEW 历史保留于 Timeline）
 
 #### What Happened
 Circle CEO Jeremy Allaire 10 月 16 日向 Reuters 表示，公司正推动进入约 40 个新兴和发展中市场，重点区域包括东南亚、拉丁美洲、非洲和中东。当前未公布完整国家清单、时间表或具体产品开放范围。[S1]
 
 #### Timeline
+- 2026-12-14｜Circle 官方披露已向巴西央行提交 VASP 申请，并计划于 2027 年初启用圣保罗办公室；监管审查中，非获批或产品上线。[S2]
 - 2026-10-16｜CEO 公开披露约 40 个市场的扩张方向。[S1]
 
 #### Current Assessment
+- 2026-12-18 修订：巴西已出现具体监管申请及本地团队建设证据，扩张从总体战略进入部分市场实施准备；原判断仍适用于其他未披露市场。尚无批准、产品开放或交易规模证据。[S2]
 - 事实：战略扩张方向来自 CEO 直接采访；尚不是市场上线公告。
 - 推测：Circle 可能通过当地支付机构、银行和收购资产扩大 USDC 的法币入口、出金及结算覆盖。
 - 待验证假设：具体国家、牌照、合作方、时间表、产品和新增交易规模。
@@ -1314,9 +1317,11 @@ Circle CEO Jeremy Allaire 10 月 16 日向 Reuters 表示，公司正推动进�
 目标区域与 Sykka 关注的分发市场重叠；只有具体走廊和能力落地后，才能评估对产品覆盖和成本的影响。
 
 #### Open Questions
+- [ ] 巴西 VASP 审批结果、办公室实际启用日期、合作方与产品开放范围？｜Circle 官方及巴西央行｜审批或上线时复查。
 - [ ] 哪些国家先落地，采用何种牌照、合作方与产品路径？｜验证方式：Circle 官方公告、监管文件和产品资格页｜首次具体市场上线时复查。
 
 #### Sources
+- S2｜[Circle Deepens Its Presence and Institutional Commitment to Brazil](https://www.circle.com/pressroom/circle-deepens-its-presence-and-institutional-commitment-to-brazil)｜Circle 官方｜发布日期：2026-12-14｜查阅日期：2026-12-18｜支持：VASP 申请已提交、圣保罗办公室计划 2027 年初启用｜限制：未获批，未披露新产品或交易量。
 - S1｜[Stablecoin Issuer Circle to Push Into 40 New Markets, CEO Says](https://www.reuters.com/technology/stablecoin-issuer-circle-push-into-40-new-markets-ceo-says-2026-10-16/)｜Reuters 对 Circle CEO 的直接采访｜发布日期：2026-10-16｜查阅日期：2026-10-19｜支持：约 40 个市场及重点区域｜限制：属于战略计划，未给出国家清单或上线时间。
 
 ### IND-028｜Visa Direct 将稳定币预充值从试点推进至商业生产
